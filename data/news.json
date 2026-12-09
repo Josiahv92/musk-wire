@@ -1,6 +1,956 @@
 {
- "updatedAt": "2026-12-09T01:40:03Z",
+ "updatedAt": "2026-12-09T13:40:38Z",
  "items": [
+  {
+   "company": "musk",
+   "title": "'TERRIFIED': Mamdani makes STRIKING claim about Elon Musk and Jeff Bezos",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05OWRWVnlEUzRyRkJpUFFfaHZaQ3pPSUx6RU1JbHlzcldFUGdzYWtId3NkRkNiWHVUMjVkUVFvYUxKR2tiSUZ4RmFvMnNqVTlRYVpHUGZn?oc=5",
+   "source": "Fox News",
+   "publishedAt": "2026-12-09T13:33:40Z",
+   "importance": "notable",
+   "id": "terrified-mamdani-makes-striking-claim-about-elon-musk-and-j-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Elon Musk Keeps Hyping an AI Pop Star Built With His Rival’s Chatbot",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnMHZIUzdXMTRtVkFIbzlMYlB2OGo3bHV5eU1CVFRpSGdoS21ReTRXbVMzUFVVRXZmamFKSFlnaEtJTHJDUWFDUGJ0ajRxRTdPTWVNWFl0ZDRweTVNc0ZGRVlqNXgwcEk?oc=5",
+   "source": "IMDb",
+   "publishedAt": "2026-12-09T13:32:23Z",
+   "importance": "notable",
+   "id": "elon-musk-keeps-hyping-an-ai-pop-star-built-with-his-rival-s-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Starlink Hits Telecom Stocks, but T-Mobile Sees Little Usage - SpaceX (NASDAQ:SPCX)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1FDc0dqVnl1MFYtaUMtY2FHbnBBVXNWNW1DcUlST3l1eUJ3N0hiWlVMTm00a0pnRjdIa19CUXA5eVZZTHkwV096alJmNzJOTm02cmN3RnpYYUl0VDMwdVZ2WHdjUTlHcXFsblY0TV9wdExHUWJrV0VuUkdPUXlTOWZvRURjTmVzRGt2SVl4N25NT0xrYnFRYlNMZy15MnBHbGppT0F0dTM?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T13:18:58Z",
+   "importance": "notable",
+   "id": "starlink-hits-telecom-stocks-but-t-mobile-sees-little-usage-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "boring",
+   "title": "Elon Musk says Music City Loop will ease traffic, Nashville leaders aren't so sure",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTkxQjBSNTlXVUJSX2ZFdlpHT2dUd3FyYTZlMHJQbnZYMlZneWpHLVkwRFJhU2hBbG5udlRoT003RC1YVXhXTlRjb3lkWXl4cmxxYjV0YTVwVGoxYjZyTEpTMWUwQURvbExTdUdkNnUycGVxc203QXAxSThNUXQ0d0VwdW1uR2FlSk9kRXg5LUJpaWNOMEJNNFNLRlZYUHZaNnVHY1Y1cTFUZlJENVE?oc=5",
+   "source": "WZTV",
+   "publishedAt": "2026-12-09T13:07:30Z",
+   "importance": "notable",
+   "id": "elon-musk-says-music-city-loop-will-ease-traffic-nashville-l-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Hamilton responds to Elon Musk's attack and insists on supporting the children of Gaza",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEhGWkhMWk9Jb3BhQ3hjMnNpVlBvRllwMl9ZWUhlZ1lsQUZ5RF9hU2RxQ294eXpsQWpKcHkzTkh6TDdyeEdFNlk1ZnhETEpMZGFnUHNLNXJiNmpKQXFYQ1pBMFdHMW5Fc2lld200THIxZUlfRFE1VVJybVM0bzJxZUJ1UEFUQ0hEQ0R5dk4wRWY0RnZOSkhlcERVT2ZSLW1HU0NvZzA5clA1aG9lTDRaYWlLbw?oc=5",
+   "source": "جريدة القدس",
+   "publishedAt": "2026-12-09T13:00:07Z",
+   "importance": "notable",
+   "id": "hamilton-responds-to-elon-musk-s-attack-and-insists-on-suppo-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "BNP Paribas Exane initiated coverage on SpaceX with a new price target",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYjM1eVJPOGxBVG9ISU5xckpMOVNsUHN1SXJVb2V6THVJWXlYd18zaEFfaWJVY3Zsdi1xUG1SdXdvOUFINF93dmN6MmdzZkZEUHR3V2xkaURHR1dzX1VnRVZIOEduNWFUTUJHRUxsVWR4eDBGcE43ODZkUENBX01XTEQyblJlMU1oNHR1WWhOLUJXNnZwVzBOaXlpNzd1OHpZdXc?oc=5",
+   "source": "Quantisnow",
+   "publishedAt": "2026-12-09T12:59:46Z",
+   "importance": "minor",
+   "id": "bnp-paribas-exane-initiated-coverage-on-spacex-with-a-new-pr-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Zambia Receives 44 Starlink Kits to Improve Connectivity in Child Care Facilities",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2hET3gxNnlhWG1QY1ZELUI0RGZIMnlUY0dhbWdxQkd3WlJ6SU9kbTZYdTNyRkN2NW9NNzdBTDJpbGJsd1BmNzNKZ0dlTVpvYldwVE9IaXFVdWNDc1M2ZFZFVzY5bm9ZZlE5LWRxRFg3Z2xTUXh5SjVfZ05MSU9PcktSd0twR2ZQeDdQVVZFYjdmSjVxZUxoVA?oc=5",
+   "source": "TechAfrica News",
+   "publishedAt": "2026-12-09T12:47:41Z",
+   "importance": "notable",
+   "id": "zambia-receives-44-starlink-kits-to-improve-connectivity-in-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Quantum Cyber Submits Starlink-Enabled GMUL 16 Drone to the Department of War of the United States Government",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNS05ZUm5vMTI5aWY5d2NyUl9DRWIzQVpQdndaOFVFcTFGX2p3bmlhRXVrQzV0WVZnM1NZMlB5dDlscGVqd2laUS0xdEJrNGxoQlRPamNMOHpsc1NhQ09yZl9ScGNLa1JkTFYtYjVkTDd3SUQyZG05aU1ZTl9wYThMQjVhS2ZHemVObWxHZXF1MzIzc09kaHVlU2dNM2NCeU1FZEdpWHpLejRtSXBNUmhLRlJFUng5QzhQRXpTdVJRR1EyQ0o1Q3d0cW1lWFA3Q2RSdmNoUkJCRmNVUE1PbGkwOFNJZ1V6dE1PS09WQnpmM1A1d1dLTFA0cEdwRlp2enRTV1h1VXVWeEFKUXlMZUJPY9IBlgJBVV95cUxNaF85THd6OVBEUlZ6SWRBZHczLXNJMTNQaTl4Zm0yWjBYc3hPbEVKellOazR4bmM2eUZoRXBrMEd0bWxYNkk4V1pVR0dKMzlNMi03Sk5SdlY3Umkzb1VlX0w4R21OWExfNWtBbTJMMGlEbzhuSWd2VXpqRnlMZGZFLWFDWVI5NHM4OGtvSnphbzRud0MzcFJDVDd4MjhoQ3Q3Z21jRDlaT0N1V252NFBVenIxZURJNU9sUktMbjJCczV0MXR4Yl9Fa0dxXzkzZno3X1VPNUVpS2JDUHpyOUtrbm9zX19ua0hEdlN0N2tsZEV6YzlSMXFNSlV1ZHpvSXBtM2Jkd3ZxbE1GbzhHcW9EU3pMSVliZw?oc=5",
+   "source": "The Manila Times",
+   "publishedAt": "2026-12-09T12:43:37Z",
+   "importance": "notable",
+   "id": "quantum-cyber-submits-starlink-enabled-gmul-16-drone-to-the-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla “Should Be Down 60 to 80 Percent,” Warns Scott Galloway. Without SpaceX, Here’s What the Car Business Is Worth",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMlYxYXVRWFdRb1B5UE42elRYakZuNTZ6cEFGYXRRQzA5ckxSQXQtNWN1Uk5SV2Nqc2xxb29MRDIxNGNoblhXcEQ0UTVBZjg0OVFxMUV3ak9lZGNaU2pBR3RQWHJ1djloSE1CS0NNNF9fc1NoQXB6UzUzMXBCUEJMVFJyc0U0eklqa25CVEVvRlJMcHp2Rl9EQXJoOElfZHVtSG1LR1JNOU1IYkQyUzhycHRHNnp6dlYzTGVjMlVGeW81a2NXUG9LQVEtZ3dMNldBaV83LXh2cWlvSk5SaUt4Z3BhRVpla0s1dmpXTnktUkF5ZkFHcEhpd1ZrTjNGX1ZqS0w1ZmU0LTA?oc=5",
+   "source": "TIKR.com",
+   "publishedAt": "2026-12-09T12:36:33Z",
+   "importance": "notable",
+   "id": "tesla-should-be-down-60-to-80-percent-warns-scott-galloway-w-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGxPM2VNX3VlRzZZbE11bUt0N3IwTnMxRGNXUlRLNFRYa28wbGN6QmdPUk4tVjlWaWFUTnJoMXdJN1lWMFNvMjRpOFpMTUxhWWQySnlDaXNSNzNjRVdfMTUxUG40MEtIbEJ6dGZsa3dXMHNvcTNLWFY2cXJTSWJHR1lpcUhaR0hyNmg1cENhV09EMmdxUG1uNzhlTQ?oc=5",
+   "source": "Teslarati",
+   "publishedAt": "2026-12-09T12:35:08Z",
+   "importance": "notable",
+   "id": "tesla-2026-holiday-update-adds-many-new-requested-features-a-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Is SpaceX (NASDAQ:SPCX) the Most Clearly Explained Mover Among Top 3 December 8 Stocks for Canadian Investors?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWJpWDZiSUhCUE9aeFRWcVJUVDBwVjNpM2l2SnNBam9qa3lueTN3TExNeWViOGNnSEkwT294UEFuQ0x3dFlrQzgyU2t4REFadnU2MHRFOFpnSWZNM0RqdU9TemI1ZEdQQjl6eEFnSDJ1bHZ4SUVydVFlMjRicTFOUEtrdzNKSk9JU0s5SlhSMUZnaFZsd0dBeXdzUVdnZ1VpRmVXNkx1cExpSjluT2VJMlp1Y3kzYUxvUXdRb1NMRldiVkNzd252OVltZEpraWNSNURVM2hrVENJUHM?oc=5",
+   "source": "kalkine.ca",
+   "publishedAt": "2026-12-09T12:25:00Z",
+   "importance": "notable",
+   "id": "is-spacex-nasdaq-spcx-the-most-clearly-explained-mover-among-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink participant feeds himself with a robot arm at home after FDA nod",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDdVbThvUG05TGRsVzJKQjJVRm9CbTdFZ2FPa2R5ZVhFQ3hGX2JycVdJb24zdHpVRS1EMXh1a3NoQm5FYlhDYmhta0c4QU5BWm1XQU1uaTJiYTBXVGxaaU9ydDJLaWZKM0xJamtNS3h6Zk1FUWNRc2NYNm9EZVFReEIxTHZDX2RqbWNVTk9ndWIwendlYWdLalFxVQ?oc=5",
+   "source": "MLQ.ai",
+   "publishedAt": "2026-12-09T12:22:07Z",
+   "importance": "major",
+   "id": "neuralink-participant-feeds-himself-with-a-robot-arm-at-home-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "SpaceX Stock Rallied Into Its Lockup Expiration, Just Like It Did in August",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUVBTWEtYXZNLXVvMEplVEZDS2taRFhVNTFjdjRiRE5SeXh1SllldFNGTnhhRHB5U2ZnZVhRYk5aWGNZOGpkWnRJS05kZi0wQXpLbjVmVHQ0V2Vid0hYYTAyRkNmNWpDa09qaGowU0JFYzNDTU5FUTBnUkd2LXNGVWNiXzBIU3Y0d3JZSnVLRmxsdzEySi1HMGJ0NG16VXZuYWtEamlkUTVISEhmLThvZ2N2ZGJ5ck8xNFE?oc=5",
+   "source": "24/7 Wall St.",
+   "publishedAt": "2026-12-09T12:22:00Z",
+   "importance": "notable",
+   "id": "spacex-stock-rallied-into-its-lockup-expiration-just-like-it-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla Stock: With No SpaceX Merger, Tesla Faces 'Immense Future Cash Burn'",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRE5qWVJQRzNWdHZfdGZfQm5idzhaRXZGOW9WTTI0eTRhb29NLWttcHltdGw3VXVtdTRDNWNGNllCQWZ1X01VdHNmc3FrSjhGQ1RDZkhGNTV2ZTNUYnpJMTk1U2N0WHFJOElkTlJfODdIX3BPLWFHUlhjVGN5Y0NQWkNIb0RXT2dQUmRn?oc=5",
+   "source": "Investor's Business Daily",
+   "publishedAt": "2026-12-09T12:16:00Z",
+   "importance": "major",
+   "id": "tesla-stock-with-no-spacex-merger-tesla-faces-immense-future-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Elon Musk's AI data centre is polluting the air, and satellites can see it from space",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMW82LUR2UnNKZ2tET0kyWG5ITXdNUW80TlNlVXg0eE81UWNONEhhUlg1TnhNNjJjb3h1OVFBNXB0S0Q3cUxQTUpsZURXWDlFTHVMcU00eEpjTzA5ZGlQYms1am5mNmpzMWVSZm12OWdPcXBPbU12MzhzaHdQX05OLVhubldTVFJWZXRsTkh2XzZRTkZURlNXbDNaUHpnX0h0cDNXSVE3TVByeFVhdnpWVkVMczFDSVUzNXp3R2Qtb0stNTZfZWlUSWNyMXJhV2c0UXRaR0J3T0tSX3QxTnZfSjQ1WUY?oc=5",
+   "source": "India Today",
+   "publishedAt": "2026-12-09T12:15:08Z",
+   "importance": "notable",
+   "id": "elon-musk-s-ai-data-centre-is-polluting-the-air-and-satellit-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla's Cybercab isn't available to the public, but Musk wants MKBHD to honor his head-shaving bet",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXBhTWh6bU95cXEzTExMSVlHcTgxeTlLYnF1bml2SXNrcFh2NnotSFRVRDFkWGZaUlNPSDJSQ2xfRWZRYXVjZ3ltc09icmxLeTh2YkVuQkFoVWw5N2hxeGZzUkxncFZYRnpDcFIwNXowNFRYSHREaWtEQmI5UjRHWTZNMHhTcmNSdkNvVFBoYVlIcHY1bTYtMXZkTjc0WEI4clhSZzRFVQ?oc=5",
+   "source": "Yahoo Autos",
+   "publishedAt": "2026-12-09T12:10:00Z",
+   "importance": "notable",
+   "id": "tesla-s-cybercab-isn-t-available-to-the-public-but-musk-want-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZm1peHZPUUlSTU9zUVZILUNsQklZNl9xTDhaUWhXaTNUbW0ydmFFRlVxQXpCYlVwWmE0LUZfbVBQOFZuUWM0TFRjbTNCNUF5MGQzQ0tsaVYyNE9HeHp5emx3eUItdzctT1RlMkFhbjdCTnd6UEZOSFlZSjNkMDJOaVZSYnJHcVBkS1g2RXg3T281emU1dlFrenpFbEVyZ2JRRmM1ZnJJRnlVX25JMkItTDFweDBvMWZMSWhPNGlaN2syQlBzdGYzckh6b2FnWHNJTzh2bw?oc=5",
+   "source": "404 Media",
+   "publishedAt": "2026-12-09T12:01:45Z",
+   "importance": "notable",
+   "id": "how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeTc2TkY2eWtWeTlINDdaMnBMa2t0T25nMGpfY25sZVY1SVJnWmpWUVZLbWhtdzVUdEpCeDlRQ01oQ2ZyNEZNVGZVWXE5Z1hINkFBVFRiNVVLZEFOTjRVSktlOFNqZHgzeGhUSGhBRC15bXE4SVYzNW5yNnpWX01sSk00VjczbUJqR0NfWnNEWlhnaUo4ck5zMllOVGV5TlNEcFR4NmFmbXdCckdNUHo1T3V1RWtadWU2U00yVQ?oc=5",
+   "source": "TIKR.com",
+   "publishedAt": "2026-12-09T11:58:15Z",
+   "importance": "notable",
+   "id": "two-firms-downgraded-tesla-in-two-days-and-bnp-paribas-exane-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla's Long-Term Revenue. Asked When Friends Can Have One, He Said \"Probably In About A Year\"",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeXZKTnU4YUdFWFktSENjYk5US0x4WUlvTUZPY2VpYkhVcF9JUmYtQzZWeVZLODN1WUQxS0x1Q2FmdHJRVjc2azgzby0zTzlDTUlmREJzeXB2SDR1cVcwbm42c044bFUzVXQ0bzQ2UzBuWm1lcG1od2RHVXNacUZHWmYtY3piQjZBYUdPbC1CT01LVlVSd0dDZkxRR3doSnZYZWQyRGZhV202QjZOeWo4Yl9wQjFCeUNLWjliV29UR09STmdUMGZkeXlkRzFGVDNNN2NNMC1fSjNCNDV4UEhoR3oyeU9QclFHVi03Rl9zV2gtQzcwQ05BcFZsQ3p4R3ZIcVFZOTVqR3JHTy0yR0VuekxYMm1UZHh2T19Qem9nbGZDbzNKVlQ4?oc=5",
+   "source": "24/7 Wall St.",
+   "publishedAt": "2026-12-09T11:47:00Z",
+   "importance": "notable",
+   "id": "elon-musk-predicts-humanoid-robots-will-probably-account-for-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla Re-Applies for FSD Approval in South Korea: Will the 'Half-Permission' Policy End?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TT1BNYW9VUG05OE1lSF9UZndBcmZnOWwzWU5pLVlEU2Qyc3NtTHpkdlhlQWd3VWt1OF9Gamp3eXhuOVgzNmVBVy1obld1akZZVmxEeGcxaW9ZQnBSckxyZ1N0Nm5qYjQxLTYwZ2Nn0gFmQVVfeXFMTlo1WWlNN0tfRGRZZEhNQl9MNHg0V3FXYnVxZ1Y3ZHhjbV82WnpzbXdwZ1VaTVNjYnBFWG5tYWx5WnZqWkhOZ2FkREtYdk1SQWF6amwyUmlralNySHFiWmNaSjZMbkdB?oc=5",
+   "source": "SBS 뉴스",
+   "publishedAt": "2026-12-09T11:47:00Z",
+   "importance": "major",
+   "id": "tesla-re-applies-for-fsd-approval-in-south-korea-will-the-ha-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5",
+   "source": "Interesting Engineering",
+   "publishedAt": "2026-12-09T11:47:00Z",
+   "importance": "major",
+   "id": "neuralink-implant-helps-paralyzed-man-use-robotic-arm-to-bri-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Lewis Hamilton torches Elon Musk following ‘hypocrite’ accusation from Tesla boss",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWR5d1pfeEtHWHRoQWVSeHA5VVVvc3gtS0xnN0dWMXRKalBOOXl5OWlrMmx4aFd3NkxaNzYycHk3ZUtWc0JuYkM5dUkzeV9DYlV3eUF6MldhWGlTRjI0OGROOHdUR3VBMF9CNkl2YWFxbXhkbzNQYzFqb3d4MXA0MWszeG5lcTJOWUVIeFhWTDIybVRJc2djUFJydw?oc=5",
+   "source": "The London Economic",
+   "publishedAt": "2026-12-09T11:34:28Z",
+   "importance": "notable",
+   "id": "lewis-hamilton-torches-elon-musk-following-hypocrite-accusat-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Starship Refurb, Pad Proliferation To Drive Launch Cadence: SpaceX CFO",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbUFHZlVRMTdCLUhFQVd2b0hBbzNjNEFjaS1odTMwdEdLWFJFZU9Oelc1LUcyUmprWWs2WmlmWUNIdWlreEV5Y2ZJSmd5Qm5vME9MSV9POThhZExxU0k5Q3BwNFZlcmZqLWRpS2loaEpWS0t0eTF0MzIzbEpTaHZSU2hBSzhjaTY4WWw2ZVZkdkcyOUFrbzdfVWVmcF9kdmNrdVk3b0g5RDdrYkVqQmZuVnNycEg4RWJFZ0lGTGx3ei0?oc=5",
+   "source": "Aviation Week",
+   "publishedAt": "2026-12-09T11:21:00Z",
+   "importance": "notable",
+   "id": "starship-refurb-pad-proliferation-to-drive-launch-cadence-sp-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Trump and Musk deny Zelensky’s claims about who was behind Starlink slowdown",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXd2aldGWUNQRk52TGN3cWFFZ0NfOFJXLW1WZUhNMmhDTUdtMWczbkVmbExhbUNIcXBxLUJ1dnAxV0ZmMGVhckpxR05TZGZCVktDS085M3FZcHdGeDl3d1gxM1NpaFM4OGJ0Mk9JSWR4R0EtR1J2Wlp3UXBHTXVIb0JrZlNnMFlZZy1kNllxRm1CR2U2NFpuT1BzRQ?oc=5",
+   "source": "The Independent",
+   "publishedAt": "2026-12-09T11:20:00Z",
+   "importance": "notable",
+   "id": "trump-and-musk-deny-zelensky-s-claims-about-who-was-behind-s-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "NYC Mayor Zohran Mamdani: Bezos and Musk are terrified of $8 billion tax hike",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3E4VHVJMzkybnM0N19QdlBIN2luajBMUmxMS1NsWk02RDdFa1h3UXJFeDd5bS1ReXFLbml0S1N4SlcwOWh6UGZXU28yMmdTUFI5Wk51aU95T3Q1T3hSeGUtUm4zbzhJb3NaeDhLMDRtcXNIeWhyYllYdXFZZWF5dzdjUEw3RUtiZFdSX2pILWlEdko5eXZIOWdPNU9iclpYYkFxR05ud1Z1UzJsMi1nWEUyaWJfVkxhWk1tOWF5Xzd0dGFSYmZoQjBnbmowcVF6UU5XWlhR?oc=5",
+   "source": "Plataforma Media",
+   "publishedAt": "2026-12-09T11:04:33Z",
+   "importance": "major",
+   "id": "nyc-mayor-zohran-mamdani-bezos-and-musk-are-terrified-of-8-b-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla Struggles Near Support as SpaceX Talks Collapse",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUR2NkttME82WlNUY0dQY0xJbDhIa05MZDFLRmNQVDFxLUlvWEFKb2F0NXptZmw4UklDcEN2WGFpamtNUnBOTkhLYUJUU3RDY0FhdTJ6ZUtyMkotZEl5cC1SSXNkNlNlU2ZBU1dGc2RWZ0M0RUJOUjlMRW5RT2J5R01sbnN4WnpiV0k4cV9nMVhkaHk4M1lFbF9R?oc=5",
+   "source": "TradingPedia",
+   "publishedAt": "2026-12-09T11:00:30Z",
+   "importance": "notable",
+   "id": "tesla-struggles-near-support-as-spacex-talks-collapse-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Gates' $500M Tesla short confirmed by Musk",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdldtcHYwbmQwZUdGc3RzY05rZlA2XzBuaVBlSTF0T2NVSXJPdlF3emwxYXdqa0Q3WHltZy1hTVNpSXk1amowcnZRSmgwalJ1VXVWSGI2OWd1UjBUb25kcGYyRWFXaGNEUHltXzFibUxnQV9jZDZXaXhYbFVFeHBwcDktaFo2Nlk?oc=5",
+   "source": "MoneyWise.com",
+   "publishedAt": "2026-12-09T11:00:19Z",
+   "importance": "notable",
+   "id": "gates-500m-tesla-short-confirmed-by-musk-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla CEO Has No Idea If Cybertruck Will Actually End Production",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5ZXR0cGNHdEJKdHhMbkxPUjVyOHdEekM4Q3RXSFFxYTU2RnlhaTdQejRKV3J6a1lYYmI0ZWpMM094Y0I3ZzlITHI4cHJ3UkVNVHV3YzFEWTVoYkhzNzlRUnR6LXplVWQ5LU1EZjBscEo?oc=5",
+   "source": "CarBuzz",
+   "publishedAt": "2026-12-09T11:00:11Z",
+   "importance": "notable",
+   "id": "tesla-ceo-has-no-idea-if-cybertruck-will-actually-end-produc-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Damon Hill leaps to Hamilton's defence in Musk row: \"He is irresponsible with power\"",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDFfVFBFa25rNVVMZFU2NjU4Si1yazk1V2dDcGx6c0xhSkx3aUlrWGJyYldPU09qRlhWMXhUeDlXb0JXQThrU0x4Vm9pOVBRMzFXOXR1WmlhT05Xa3ZLV3l1a082aEJxbTJqYTR5VTlkWE5Kd1ZaLXBzbmMyOF95VjRZRHdYMTdZSDctc013b0F6QkE0TkhrcHZIWlVnSXN4V3hkSlFYaHNSUTlWNUVQOQ?oc=5",
+   "source": "GPblog",
+   "publishedAt": "2026-12-09T11:00:00Z",
+   "importance": "notable",
+   "id": "damon-hill-leaps-to-hamilton-s-defence-in-musk-row-he-is-irr-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink Patient Controls Robotic Arm With Thoughts, Feeds Himself for First Thanksgiving in Nine Years",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwanZ3WEE3X0VoRUZrX19DSXVsblkzVW1zZUY5YkxxU1FkOWlkNG1yZG9aYnJzOC1qakViUVFaQS0xSlJYeXotZkF6SmxmdmpEM3EwS0p1emY1T1dmbHlEejc1amMybFBRblpkSnJWVVRLMURyVkE?oc=5",
+   "source": "BigGo Finance",
+   "publishedAt": "2026-12-09T10:55:00Z",
+   "importance": "notable",
+   "id": "neuralink-patient-controls-robotic-arm-with-thoughts-feeds-h-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "terafab",
+   "title": "Elon Musk's $100 Billion Chip Dream: Navigating Its Most Challenging Moment Yet",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtMjhvTW1ncGZha2V4VzRELVlRVnVVQnV4NDNSMkhWc0FZNHVfWE1oc2gydEZjYlhaMFNWcVEwSGZEVF9CM2lHajRzbEcxaVlXbmEw?oc=5",
+   "source": "36Kr",
+   "publishedAt": "2026-12-09T10:53:07Z",
+   "importance": "major",
+   "id": "elon-musk-s-100-billion-chip-dream-navigating-its-most-chall-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnk4bFZsTzZqdTVWSGZoZy1IZFNid1BXaVM2ZXp5VmlvSVB5MWMxTGZnZWVsS0VscnNFaEI1X2tXZHFMcUVGZXp4dnc1OTE0dFo3V0pKZDdCYzR5OGl5X1p2Uk82aU5mUWZEWFdwWHU1cWhPMDhNLVV3bFVwVXUxbWdNVk9DbWpFRE45UFBjd29fTFh4dmVfSHBYbEJhakVDbms1OXk0dV84YnVBZ0dSc1REdXhiODBlZkFZbQ?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "publishedAt": "2026-12-09T10:43:21Z",
+   "importance": "notable",
+   "id": "spacex-says-at-t-verizon-and-t-mobile-are-freaked-out-by-sta-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOW9kZjFiSTNUc0NJWlYwbjlueEQ5ZkR2Z0ZpMHNWcXVyakl4MGR5VFFCWnhLd1I5T3hqQnUxVjJwUER4eHY5U3ZMd1FwaFhqWkR0VUZwVTNEcTNWTGVYYVdSLUpXRXRRTlo4dUNNNGRiWlZsR2NVRm9YcERMRG1WSHhUSkxpZTVOM2hqTXJITWpibGI2bi1jRWtjZ3FGb1ZfVjhxNDVCakZURmgyQ1NNeWg2dmxrbmNRNU9HSjZFdDBjYkhtOGtzZDhScGhxa1ZCRUJpT21CR2ZTU1QxVmllbklB?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T10:35:37Z",
+   "importance": "notable",
+   "id": "neuralink-patient-uses-his-mind-to-control-robotic-arm-feed-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Zelensky suggests Musk was behind Starlink slowdown that let Russian missiles in",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmdrOEhBTzc4NjNlSU9vODdSeVJrQ2xNRGxpSHV0WTllQXp6VjhkUUxHTGJqTk1UYndkVWMtLXdhMmtOQ2w4SXU2Yk1VUW1uT0dmUVIxVzV4SkZjc193U1BEbnZtYU5oZ2pZbzRMX2pmb1BKQzB0bl9yekxYZzdkcExtb3c1bHBXUU96WVA2YzI3TWFsLUtqZ2stZFhxdw?oc=5",
+   "source": "The Independent",
+   "publishedAt": "2026-12-09T10:28:00Z",
+   "importance": "notable",
+   "id": "zelensky-suggests-musk-was-behind-starlink-slowdown-that-let-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Obama says Musk, Altman and Amodei warned him about AI dangers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1ZNZ3JqUWk0WW9NbUlnZjZzTmhDdHVTNHJyR1E2VURUR0d4eGIwSzFwUVFkTEZtcmFUTzlqM0VZOUk5RFR2WXFNajhDWHpTSVl4UDFPUEVFWHZyb3ZXUHc5bVBydE9TRkdvbGZyRUZodnpHOG9PWk01OGdESzU5SkZUbk5CS3JZOVE?oc=5",
+   "source": "MLQ.ai",
+   "publishedAt": "2026-12-09T10:22:07Z",
+   "importance": "notable",
+   "id": "obama-says-musk-altman-and-amodei-warned-him-about-ai-danger-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Zohran Mamdani Fires Back at Elon Musk’s Tesla Over $48 Million Federal Tax Bill on $12.5 Billion Income",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ1dhZDdzbEdNbUhtaEJCYTR0R1RyWGljSi1jeW9CcTVJYjhHZ1htT1ZsWkpqcTJaYkd2NWlNT2tRcV9Sc3ZDTm85Y2dtVjFPN1k4a1F4NFlJc2hBLWw5ZFYzYWZzTUEtNW1BQnVjUWlBWHlyZXZWVzR1dUptLXRaQ3hHclFZQnBQNFIwYlVWRXoxTTJNdjNYZk5mVnVEdnBhT0tSdlVpQTBPMmFZRjZIZ241WkpvSUp2czFvR0xmdUM4a0swRTZfSzlLUEpQdEtnRmloMlE1dWZ4UDYwclF4QVExUDY4ay1ocUw1ZmgwZWljRFh6bDI0Vk1HYTB4OFV0SFloOHBLdWkxMENo?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T10:15:03Z",
+   "importance": "major",
+   "id": "zohran-mamdani-fires-back-at-elon-musk-s-tesla-over-48-milli-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "How Neuralink helps you move robotic arms with your mind",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU9iXzBpeDY0WGVNVm9WbGNsTllORjlHa25OeVFVQjRTQ3NneHpCN0FsMFRzUDAtbjBhbVVBczgybG1OcldEOHR5bDhWZ1VsSjNEUlBoOUxiYzdBVU44b2NDaXN6dlhTdXBDTXVJMGFoYjBtUUt0Wi1Xc3JFZldZQXJRa0x1TzNUWjZnclQ2R2oxaU5lclRlRWhHN25xbVl1ZFZSRU5KQVV0WWIxemY5am5kOHhSdVVqa1E?oc=5",
+   "source": "NewsBytes",
+   "publishedAt": "2026-12-09T10:08:09Z",
+   "importance": "notable",
+   "id": "how-neuralink-helps-you-move-robotic-arms-with-your-mind-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "South Korea's Answer to SpaceX Takes Shape: 20 Launches a Year by 2035, Reusable Rocket Recovery in the Works",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvOTEzUWp2bnlKdDAyVS04MG84UURYbkdJMmxDNUJnZjhNcnFOQ1lBbFdKMzFSM0RTTEFmUHBHNDVfRkpxXzlSaWxJTXZqcjFHTTktd2JnbTFaSzNpRjhKalRvWXpVRjBidE1JWHBCc3oxT0FNd2c?oc=5",
+   "source": "BigGo Finance",
+   "publishedAt": "2026-12-09T10:05:00Z",
+   "importance": "notable",
+   "id": "south-korea-s-answer-to-spacex-takes-shape-20-launches-a-yea-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Putin’s Starlink rival will shorten Russia’s ‘kill chain’ – and Britain is worried",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmlydEpFLXVMZ0t0MXE3R1dFcUFIR0R2YzFZcnhxaXIxN2ZSN2c4MTNXckpoaGdPcUxOQkVOcjg4NHg0ajRtaFo3Z0VraXZsbVNEUXFqYVprNEwxNFFzb0thVnBudXN6ancyTVZLblE1eWhLWGxNSkJSQlNPMVhvbHBYTkNnMGp6Q0drNnVfZmVTRmZmYmlSeDJFVQ?oc=5",
+   "source": "The i Paper",
+   "publishedAt": "2026-12-09T10:03:29Z",
+   "importance": "notable",
+   "id": "putin-s-starlink-rival-will-shorten-russia-s-kill-chain-and-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Watch LIVE: MLF Starlink Team Series Zenni Summit Cup Presented by Abu Garcia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUEgwUGhnYk4zV2YzemJ4WV9JQ3ZDSHFkMlBMZnpUcF9ndWpGS3M5cTJWX0E2QmxadFIxMFppN0pyN29Gb2twSjVfMk4zRmp4c2xWRl9nRTlFd1c3SGI4Q1pmV3l5WklfS1l5bjhhR1ZtQ2hIaUE2b1U5UUVLV01BNFl2ZGhld3ZnRklBQU1oVlFyUm1uaVNYMUJuWENSeDhOTXlRLXRPeFhZU095QU9JLWxiSkJEdjdQZHFsLWFVbjNxQQ?oc=5",
+   "source": "Outdoor Wire",
+   "publishedAt": "2026-12-09T10:03:03Z",
+   "importance": "notable",
+   "id": "watch-live-mlf-starlink-team-series-zenni-summit-cup-present-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla posts sales rebound in China, easing concern in world’s largest EV market",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQUU0Rm1xaEJodF9VdVh1VUhpcGRTZUNsaGkzWmJ4UHo4Z05TTGdSVkRVUkhUS05QYTZNWGJtU3A3RlBUOXhIS3lzZWFITTlnRUtNdXI1Q3Nlc1JmMmFHQWhFWjBtNlhqMVp3dkdaTVBtQWlCb2Q2NkZneGFPMzY1QjM2ZnhiT2gxT19KWndnMUVMZzAtRlg1S2poV0xOaGU1QUtnaTY3c3hMVzdzdmFneHVkQW9BT0MtVDBDZUpGTlNzQlpBWkRUWHNWSlE3S0I5ZkxoTGMxblfSAdgBQVVfeXFMTU1LcEQwTW1TNFh3SWN1MVZyM2tHUGc0eHQtSnZkVFhJX0FnWXBhLWo5WEJadkZSOWp4VUR6TDBzdWdnSG42dm1UOWI5OFgyclVyYjN4VU9TTXpzY0tKWUVqTWRmNGpveEdwS2hkejV6dExPNmg2RWl2LXBYVWRfLUFOd2JaM2JLeUZCb3dYQWc0aUkwMlRONHBjRGR0eXFoOUFwMXBlVkRhZlVadS0zc1NORUFkQU9qWkYzQl82eVY2TnVBV2tsb243TTdUdFlQWjJCa04zeUpI?oc=5",
+   "source": "South China Morning Post",
+   "publishedAt": "2026-12-09T10:00:11Z",
+   "importance": "notable",
+   "id": "tesla-posts-sales-rebound-in-china-easing-concern-in-world-s-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "SpaceX CFO Accuses AT&T, Verizon and T-Mobile of Forming ‘Cartel’ to Stop Elon Musk’s Wireless Push With",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVC16SGVZb195WTNid1dnckhHLW9LM0dyNnJvSnY2T3owdWR2cDR3QUZFU09VM2JXVVQtbFlZa3ZfS0RKaVBLTmxKOGdCZ3NFR2ZleW55cU5kUV9JQlBscl9LM203VnVlVk12VE1YNlpFbnNObVI4OTVIUk5TN2FvU2I1bks1M2JJUUVXTktmZVFnM3hiNGQ2bVI1b1Uta2xDZlRETWUzMmwyR3JhYXhtUUIyRjk4Znd2VHVXQ253MWFqSEtzbmlNX2JrT1pHUzBUaU9FeGJLLVVaOHNHT2phdFY1UFJmZw?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T09:49:41Z",
+   "importance": "notable",
+   "id": "spacex-cfo-accuses-at-t-verizon-and-t-mobile-of-forming-cart-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Is Elon Musk the most hated man on Earth? He is certainly the unfunniest | First Dog on the Moon",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnFSV1ZrOEVhTGdIZ09zOTl3ZTluNm5MLWFGeUhCbV9YRzNzVjZZaS0ybkNsNTdsRWRPeU5kY1BybnE3V0U2WWtHcmhrTzNSaDNjOWtqNGJTUlBOZ3NtbHJEMTNVTGc0QlRheFhfMHF5bXNRYndNSGhnVUJnTW9SMk42WEk2eG1jMlNwTnhQSi01aTVNUE52dF9OeVdMdmRCOFhBNHBhNmt4OXo2Skl2cGRGeGNCNFM3OURoVUJsUC1vcDdScGM0M1dQaVRaQQ?oc=5",
+   "source": "The Guardian",
+   "publishedAt": "2026-12-09T09:44:00Z",
+   "importance": "notable",
+   "id": "is-elon-musk-the-most-hated-man-on-earth-he-is-certainly-the-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Goldman Sachs Research: Revalues Tesla After SpaceX Merger Talks Collapse, Maintains \"Neutral\" Rating and $360 Price Ta…",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUpUN2lJYkcwUzRZZm5neGxfZ2tlOVRONG5iY1hxT01ZTlpIejJURno5Qmg2YmMtMlBPWm9pbFNpRW83THYzLUlucmV1Y1VJckw3QWRwTUZId05XM2NTaWpwNTliYlJqVmtZV3lnY18zbk1Dc0MtSHMzVzFjVGlaWU04WUtSREh5OV9hQ2k1X3FHd1YxX3czcDBRTQ?oc=5",
+   "source": "深潮TechFlow",
+   "publishedAt": "2026-12-09T09:42:22Z",
+   "importance": "major",
+   "id": "goldman-sachs-research-revalues-tesla-after-spacex-merger-ta-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Poland charges two Turkish nationals with Starlink sabotage on behalf of Russian intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkpKalRJYjRqczB6eFVwMTUwcnBYNGJFWlRTUXE0LXdyY3FwN2EwdHhaUkdXQkdLTERBZklLZlQtc1g1Y3JRRmM3ajVreGYwTTlFc1RoNHp1R2h5R2RROEFiZE95XzdhbWFXa2NaM2ZOQXBCZlJGRi0ycnFEVm42bVhiU2RtV0pnc0lCbFdNcEYzRFlaNmRSaXRDYWxuSWNkTEVvaVIyWXZSenJQRkRVTHR4YzJBdC1wbHdINHNqTFJ6VmgzamROb1Nn0gHPAUFVX3lxTFBPUDRBVXlOWHV6ekdlQkdOWlh4STg4YmRIcTdXY2xROGt5ay1rbFVIM0NpNE5HdVoycmZIRGpHTkU4YlhoWFBpdnhKbmxEZ184NXJFMHZkSFFRWU9FQXJiYjhVSFJ5c0JSVFZBQUZydjM4NXAwRGpsRy1BVnNBa2s3RV9zZWZRcm9TdEFuREE1b3N4VEJUQWlsSUYzQUdSSGotTzZkNUUtWHZ4VEdHV0tlak1WdWRaSTRueFY0b1lxc2VvbTBVbFl5NE9mZmtnQQ?oc=5",
+   "source": "Hromadske",
+   "publishedAt": "2026-12-09T09:34:00Z",
+   "importance": "notable",
+   "id": "poland-charges-two-turkish-nationals-with-starlink-sabotage-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Bernie Sanders Slams Elon Musk’s Monarchy Remarks, Warns Against Billionaire Rule: ‘We Fought a Revolutio",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDdPbzRxbmlyc2ZPSXJLWHo1dVZ6SGVnMXMtZFhHQ1lTX2ptTkh4S3I4ZThPb1lKNDNXVWRBd25fMjBfb2Vwd0dEMTNmWDBNYU9EazhnLS1TY3p1eTVEb29FREFWbUpVYnNEMEhGMmRuWkxJcERXcFhiYlR6S2E0OVFBZkE?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T09:23:23Z",
+   "importance": "notable",
+   "id": "bernie-sanders-slams-elon-musk-s-monarchy-remarks-warns-agai-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "‘Shut up and retire’: Bill Gates facing backlash following beef with Elon Musk",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRUFJaGxvanNtdG5uMmpjOElhN1lRTTd5bzRDSi1XZHpPV0VnQXNjR2xLZlJyNlVTM003M2xxeVNFYmdfOXJFVHVBcGFoOWs0MlJjclVxTVk1ZXk1cG13UURPdWxWMlFPT1NVRHFaMHdNLXllVlk5alJMemJjMWk0SkxFWXdta1hYVnI0ajljWllfcGd3dk56QlVYMUNiSUw3amx5RFNvWkc4VnJaelRaWXpQd2RxeUtFZy1GMGc3TFFJTmx2NXFfUVo1bWpOMDZLMHJVUnNfTDZQNGRCYnRJQm14cEpWNmtyeFhWMWJCczM5SDF3UC01T9IB_gFBVV95cUxOSXZrd3Y2aHUtZFNvME5jVkpLbFFPZW1idkhHaHJEX0NxVlJpVkk3azVmTnBoNWtrbW9oTDJ6bklNcDlWcnNDT2VVZHJxTG5MZ3BJQmlWU0piZEhGUTQzVEpTRWpDMFVtU09Kei1sNllmWDRiUUFmcVlIWmhUWFp0Vk9Kc0IwVzRQLXZBMFBJV3ViVzZSZWJIdW5RRzdhSmJSTkR5NnFqTEo5bkcxQ2J6akpHYTdVMHEzTUdBNTlpYUxMSmNIczhqOG1wZWhha1p6SXVSWjJucXJtM3pHSzA0QVFQMXl5ZEM2dWNVczZhLWQxUm1DY1JBaUp2NS1CQQ?oc=5",
+   "source": "News24",
+   "publishedAt": "2026-12-09T09:10:07Z",
+   "importance": "notable",
+   "id": "shut-up-and-retire-bill-gates-facing-backlash-following-beef-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Elon Musk Praises Xi Jinping’s ‘Incredible’ China, Warns US Risks Falling Behind as Tesla, SpaceX Target",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVExORHN5Sml1SGt1dG5hZkFaLTQ5UjFPeExBeDUzS0dzeG9CU2NaR181ODcwTE5aWWRUTS1iSUs3ZFNtUkpSTndFNm4yb0tBLXMteTNITTkxTWdvSkg3NVpLaUxtVDJzdmNCSFV4QUYteHozbFlqVVBTcU9KTTN4ZndvOHNycEZpWFdRN0hxYldWell6R2FtM2cyYy05UkEyT0FJVmJ5aXlfMXVxSUs3M3F5VTVHdG9EbnlqQ2ljMUVFS3NzWDF1MnNhYTVEMnlTSUlRaVczWV9qNk41bEZRSjF3THI3M08tVjhPU3ZQR2JnU0kteEZmanNoeFRndU9GU0NJRUdvZw?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T09:07:39Z",
+   "importance": "notable",
+   "id": "elon-musk-praises-xi-jinping-s-incredible-china-warns-us-ris-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Poland's Starlink row exposes Europe's dependence on US tech [ANALYSIS]",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUVFCWUt3RWJMRWRRRnVFQ0E4d3pIODRKVEZlc0NPVExUMWs2ck1DVlN0UzBkajRkQlVaWDZMVWZQZDQ3WUdKaG5aUk41MjVMTjg1dUtXNzQxRU9ZUGpXcXVhQThUejZ2Z0VzbGlGRnVtd2t0NUdCTGFKQjlVeUtuZHpIaWk4RjI1QVJvRjJ3?oc=5",
+   "source": "TVP World",
+   "publishedAt": "2026-12-09T09:07:38Z",
+   "importance": "notable",
+   "id": "poland-s-starlink-row-exposes-europe-s-dependence-on-us-tech-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Duxbury Police news",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5bnJYSHpoWV92T3BPdUVEc0taLTVSeXk5TlUteHBPRW9fSE9BQVI1SzYyV3lIQ08yVU5vSFZZUk1ZNTg1YlV0eU03cV9tQWtyWEwzOEV0NktGRl9XTDhpR0h4cm9BQ3l3Z2ZnYnpJODQ?oc=5",
+   "source": "Duxbury Clipper",
+   "publishedAt": "2026-12-09T09:05:42Z",
+   "importance": "notable",
+   "id": "duxbury-police-news-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Video | AI News | Elon Musk Believes AI Has Begun To Outspace Human Intelligence At Accelerating Rate",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3pEODRFUzQ1Ynk0ZDVaZjhjQW9IYjZmZHBSX2FSdlJScEo0SU1iSWlBcFg0NVBSOVFBa0FWcmhUVXA5SzVSUURjZjNFUFc1MExkdUw3MzRCTlR4dGRZRFVLUzhLYjJOVnhfbGdwVDZVRUZ6R3VHVTlaYmlPVXU4NG11di1PRnF3MFpFdG5SbVVidDFYS3BJRFp4UUFjcnB0ZVZjT05NT0UtaFVNaDJYWVphTUpoN0FUdmkxU2dCUmdlWW5z?oc=5",
+   "source": "NDTV",
+   "publishedAt": "2026-12-09T09:04:18Z",
+   "importance": "notable",
+   "id": "video-ai-news-elon-musk-believes-ai-has-begun-to-outspace-hu-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "STARLINK V4 could OUTPERFORM an entire undersea internet cable. Around 99% of internet traffic between continents travels through undersea cables. Everything from banking transactions to international business and video calls. Damage those cables, a",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZjEzRy01OEE3SEk2YU9Cdng2SnA3MDAySmt6Y2ZIVmV3QVpDcGNPejJ5WVNVaklldDBjRFRkVktpUE5tWDZBal9mNU04aWNIaUxJemNDUXl4aVQxUUhLc1FteWlDX3RJM0lURA?oc=5",
+   "source": "X",
+   "publishedAt": "2026-12-09T09:00:01Z",
+   "importance": "notable",
+   "id": "starlink-v4-could-outperform-an-entire-undersea-internet-cab-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Kara Swisher Invites Scott Galloway to Witness Elon Musk’s Washington Hearings in 2028",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OMjNwY2RnUU1nTWpkbU5ScFVTTEc4NTcxR09FVXJQZzk1Vmc0bEFfQl8xMGtIUGthdjhF?oc=5",
+   "source": "Howl.Link",
+   "publishedAt": "2026-12-09T08:46:19Z",
+   "importance": "notable",
+   "id": "kara-swisher-invites-scott-galloway-to-witness-elon-musk-s-w-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla & SpaceX Terminate Merger Negotiations: Elon Musk Suffers ~388.2 Billion Yuan Paper Loss On The Same Day",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sOTg1SkxldkNQRVpHZ1h2RG80NkJ3M25GS1dpem52LUIyU0ZhaXZCQXB2U3AyQ20tZFcyYjd2SE5CWE1GRDkxQzRFQmt1RWZfeG4w?oc=5",
+   "source": "36Kr",
+   "publishedAt": "2026-12-09T08:42:59Z",
+   "importance": "major",
+   "id": "tesla-spacex-terminate-merger-negotiations-elon-musk-suffers-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "“It’s My Car, but I Have to Pay Every Month to Use It?”...Tesla Cybercab Changes the Concept of ‘Ownership’ [MK Biz Review]",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LSW9jc241b09sa0JKQmdmYlJpYmhrQXR0TnRDelFZNHJlalo1RmJCeVFod0hOb2k3YmNkMnFFLUFqT3lnM0Fqd3lEQQ?oc=5",
+   "source": "매일경제",
+   "publishedAt": "2026-12-09T08:40:01Z",
+   "importance": "notable",
+   "id": "it-s-my-car-but-i-have-to-pay-every-month-to-use-it-tesla-cy-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla’s $1.44T Cap: 77% Rides on Robotaxi, Optimus Bets",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1NyVGwyR3d3VWhnRHYtTy13VFpqWFI5bE1IZ2FOQUVaeks0bVc2ZnN5NWhyb2t1a1p0RHlHVWRQRFNqdXFOSzlfaWpIU2I3LXU1ZUNRQVhpZWdsZXl2Q05mTkRmNW1pU3d6WDBncjJNTGVhZmFIZkI2OGJKcEVrTDFGZW51eFJsZjhFQzl6RUMweWlZa3lEUTdPbjhaTm8?oc=5",
+   "source": "shattered.io",
+   "publishedAt": "2026-12-09T08:35:19Z",
+   "importance": "notable",
+   "id": "tesla-s-1-44t-cap-77-rides-on-robotaxi-optimus-bets-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "🇺🇸 Elon says a Neuralink-style implant could eventually let you upload a snapshot of your mind 🤯 \"If you could upload yourself to the computer, or it would certainly feel like you've uploaded yourself to the computer. I mean, you wouldn't be exactly yourself, but",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOWZSNXFnRlhfeUo3d0QxajlHOGVpYjJnajNwYkhNY3NCcUV5c3ZZQnZzUkR4VDlZSF8ydFN3VzRjbkprZTh3OEx4VGxhZTBpWThtazRNM3AwU2ZxbW9SdDlESEhCeGdYbmdZVQ?oc=5",
+   "source": "X",
+   "publishedAt": "2026-12-09T08:30:01Z",
+   "importance": "major",
+   "id": "elon-says-a-neuralink-style-implant-could-eventually-let-you-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Paralysed for 9 years, Elon Musk's Neuralink patient can now control robotic arm to feed himself,...",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZmtldHdiUnhiMnFzTzlBdFpGSFlkLWU5MEVWWDRjZ0lIYWdzbWdUN0hsTnd4cVhVS2RWeHhzU0pyTHpNenYyWDNvczNDNFR5UElNNENhSS1hbjcycXJpM0toZkd0cDR6blVRLXFCOC03RjRhbVd1YVppZXZmT21DaG5ZS1VtN3M0Y1FsZTZQS3RvN3VmTmJqbTh3aGtqeEJXdlJDUFNQbU85eWF2MUF0cGN1SVQzcS1CT2NFRGJYeVJzV1ZSYTQ4RU9CQ1Bud3FuQmFlbUJ3TXNMNDhCdUFEMklaMFBKckNmY3RzQzNSUTBSNXRiR1ZOdjlnMFZLREcwY3ZKNTB1WWRYM1pBQWlsM1A0RDMyUFpYdWJ4TGM0S1picGFkUUJ0STdUMVNubEtiRGFLR3dvNVh3VksxVVpCV9IBxgJBVV95cUxOMzJzN28xTmJhX0NQT25VeTQ0ZlBSRXJGRnVHLUw4ell0NVBlN1VZT2pydk0tS3ZQOFYtSGZyLUoxQ2VRWms0ZHNQb0xUeGoxem5nNncwSW91VG8xZ1czR3d0TDBYQjlHT0NKWWg5TUJIS0NySEtSZTE2UTRKLUttQ0FRb2RIRmNfVE14aGZGa1ViNklzNzctREl1aTROdnB4SkNkc3lTVVFtUnB3eGZfa0VreVFYd19BdTVLYWVRdWRNMmdhdGdabWh0UThCWDNqbExsV1RrV1ZTZ21RLS1BSnl2bTAxbV9rQkhTejl6RDc0dGNMVGk3bl83dlZSbmNqRE9aam1SLVNjdG9ZUGhWdHdIWWtvUkFfUFVkbzJMR3Y2c2pYbWg1MklRQ3QxS0h0XzlQSENxZXdLaWZ6NWNaRzF3LWtCZw?oc=5",
+   "source": "Moneycontrol.com",
+   "publishedAt": "2026-12-09T08:29:55Z",
+   "importance": "notable",
+   "id": "paralysed-for-9-years-elon-musk-s-neuralink-patient-can-now-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Elon Musk’s Father Claims He Persuaded His Son To Provide Starlink Access to Hamas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVExZRVp1Ry1Yck9oWlZlR2ZOWHMzQ0l5aXotT3RDNXRVWDVZY3k5LVlKTDNRYnRhVWpFNHZoU1F3WTViR1lBQkQyRHpoMkRuUERIaXRaRFVGS25rTU00azZabGppaHlCeVdfUktIS21QcVd5WnhORURWVG9JMENrRk16UmpybmVndDduSVVYMHRNNVJyV0VOZ05MYldQaFdNRjFhbFIyd1RvTDdZM2xZaVpmbHQ5bDRV?oc=5",
+   "source": "The Media Line",
+   "publishedAt": "2026-12-09T08:26:15Z",
+   "importance": "notable",
+   "id": "elon-musk-s-father-claims-he-persuaded-his-son-to-provide-st-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Ukrainians again googled outage schedules, searched for EcoFlow and Starlink, and were interested in electronic warfare. Google summed up the search results for 2026: there are also surprises",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sS0FXMm1BTFlKSWtnNUFwd1Atczd1R0c1M21mRlNjSTAyRTBjVFpGY19tZVFZb25XMFl6WlZNYnVhNXF4RDFJdnl3Ry16ZDNVeVE?oc=5",
+   "source": "dev.ua",
+   "publishedAt": "2026-12-09T08:21:00Z",
+   "importance": "major",
+   "id": "ukrainians-again-googled-outage-schedules-searched-for-ecofl-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Amid delays in Starlink's India launch, US to review reciprocal satellite rules",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDdNR1lsZzRCN3kwY1RnMzJuNExaenpLWUVjX3lOclpPY2t6TDA1SjRUZ0Q1eUFQUWYzWUdSczRVcFZQZ0hHdERTU3Znb2RGSFlzUzBCdWVZYkpQUGZlR1N1RnUwUXU2T0M3SDV4aEdZV3JPaWlNNjl4T3JaSVk1dDhwY040RnkyZkU5bWNTSUVEeHE4NnYzeUZ3SlQ5RkpFOXNLdnJpMERQQ0Nv?oc=5",
+   "source": "varindia",
+   "publishedAt": "2026-12-09T07:59:22Z",
+   "importance": "notable",
+   "id": "amid-delays-in-starlink-s-india-launch-us-to-review-reciproc-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMm0tUGhjZjFwY3BTZXMyX25IdGFDbXVwZHc1cno5R0JodTQ2RzlSMlpwT0pUc0JkS0NKMy1pMzBTcmxYbzJFYV9aalh6eHlEN1ZVcFYzR1RTaXFnZ2xZRnpFVUlOYWhtdjRCazF3a2thWDNxdG9PVUFJWHRibllic21LQW9tM003ajBtVkZWaHVZX1BseUM0cGZzc3BvRmZ5Y2Z3TUJCdEdDQ2xpelZLSGY5ODVHYWNaUXY0c213d29YYkd0TGlUc3V6Ri12ZVQ4MkZkcnk3Ml8wUjl5eGpZNzRHV1ZDdmRPWnRZcnE0dk8zYjhETGxPaW4wMVNhSzhsM2lQMkRPOS1SNU84VWVZZGV3YW9BNDJMeXVvc0hB?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T07:36:34Z",
+   "importance": "notable",
+   "id": "cia-creates-secretive-unit-to-brief-openai-anthropic-google-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Starlink's plans to launch one million satellites concerns astro scientists",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHh5bzZxZzgzbzlyWEs3cFhSSEVpWnZzeW9UaVhBdHZVclAzRjVITm1rblc5MzRZSVE4OVMtZVNrRW02N1cxT19pSXVIcFo2T0twZnE5UHV0N242ZmtOOWtCZXl6d2R2ZlA0Tk5qSWlNbGs0SEU3eVJtVmpYb0dzbEFzSUM?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "publishedAt": "2026-12-09T07:33:55Z",
+   "importance": "notable",
+   "id": "starlink-s-plans-to-launch-one-million-satellites-concerns-a-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink helps paralysed man eat holiday meal on his own after 9 yrs",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG9HdlNNS0Fjd0RhRWF2dTByc1V3NlM1Z3B1b0JWbDBtZmR3VTN3alVlbWtqN1FsMWZMZ1c4d2dIVkVLbGNMUUxQdExqaTgyMlVxLXdmY0d2N0Nhb0xPOWtfUjlqTk9zd3dxRU1majBEblRkTkxuSWNGZ0I5NEhkZmhiQldPak8xMUQxQmNoeEF3Z3NfLUhBRjl3R3psLUpzUW5mRlpMbnJNWE5KS1JBRGFB?oc=5",
+   "source": "Inshorts",
+   "publishedAt": "2026-12-09T07:32:51Z",
+   "importance": "notable",
+   "id": "neuralink-helps-paralysed-man-eat-holiday-meal-on-his-own-af-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObkh6Rkt5V096Yl9SSEl1X3IzOGxPOFBURHRpRzBweXBTOFRieHZzdHBaY21MTzdRdjZGWWJDZ09mRXJJd2dudG9VRXdRZzdwOEduQmV0M0lwOXFFTU83aXBBaTdpUF91dDdtOUNVZUliV3NWYWRSMlUtVnMxcmdDTC10VXdINU0yU3NvMmI0bW9LUGhZYzd1Qnc5WVhMX3ZDQXVHN1hPWQ?oc=5",
+   "source": "Moomoo",
+   "publishedAt": "2026-12-09T07:18:13Z",
+   "importance": "notable",
+   "id": "musk-s-bitcoin-bet-at-tesla-and-spacex-is-starting-to-look-l-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Starlink to build Zimbabwe ground station in early 2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDNtc2tlUktVSXZWSGdwUVRQRl9tZGlrX3dBWExGWm1scTc1LVY4c1liZlR6OGU4WmhHaTV0VGhtMU1GajBqZmUzVjlNZGlWczQ0NzF4cXBNQ0dJN0dPYk91alNQWFNQV3dFc1BwZXo1ajNkRmV0Z0xwVVAxOXJYOXQyaUxudjVfUmZDODVoMW4yRVdYYm04cy1TOGUzZzA?oc=5",
+   "source": "Telecompaper",
+   "publishedAt": "2026-12-09T07:10:35Z",
+   "importance": "notable",
+   "id": "starlink-to-build-zimbabwe-ground-station-in-early-2027-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "ai",
+   "title": "Musk Says AI Will Be “Very Good at Succeeding in the Attention Economy.” So Where Does That Leave Netflix and Meta?",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTG8wVy1UTmdnbXlMWG5RNldCMWxlSW8xWC02eWR3UHU1R3NKdV9ZQlNNWlBvMmpfWDJuYzdUQkI2VHpGajduRDd1UllyYkZHTDAtc1ZzSko3RXhsNU04X1BrcWtta3NMcXBROUVPeDBQelRqaGNFaXFOVjh4S0xlWjFFSzhSRmxGTXczb3pzREFWQVNOQzRXWjhmMkpVUFdISDZhUzJEbjZRWlF1aG1MVE92eVhpVVpUS3VnSzdEamg2RG5mZXJHY2VFTEE1SjNmaWFV?oc=5",
+   "source": "TIKR.com",
+   "publishedAt": "2026-12-09T06:45:00Z",
+   "importance": "notable",
+   "id": "musk-says-ai-will-be-very-good-at-succeeding-in-the-attentio-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Lewis Hamilton responds to Elon Musk over Gaza and wealth",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWVocXdUREJ4WERGQVNiWC1HNWxCSUVOb3ZUVkstbXRiYXFHTkloWnlUYzFoU1NDa2liLTZYdUhIdUlmSnVHOFB3bzdOdzRSMkM2ck9DSmEtSFJfX0VYaHVuVEdpSWxBbENpRmNTVlU2ajY5R1h2WWlVUFBvdkJiM284a3VXYTFPYWJNcENHclNxVEw0Ync5QjF3cVBHYTlXZVZTZXREdmd5M0szYlM3LWlGYWVsNHlL?oc=5",
+   "source": "KarloBag.eu",
+   "publishedAt": "2026-12-09T06:32:34Z",
+   "importance": "notable",
+   "id": "lewis-hamilton-responds-to-elon-musk-over-gaza-and-wealth-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "\"Starlink Mobile\" is pie in the sky thinking, at least in Australia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyRUtZem9paVBPM1NhU01hbmcxdUx6Xy1QTUxPRGdfOVVVR1RkeGk5SUpwdkxfYXVmU0FWTnhHN3dJWnBmeWhxYXp6dEM5U2lYM1MzOFNXZDFpaHRqMjVFUHRZM0l0UWtxUk5fRWJHLS1hYk1jU2gzZVN6T2txdw?oc=5",
+   "source": "WhistleOut",
+   "publishedAt": "2026-12-09T06:14:50Z",
+   "importance": "notable",
+   "id": "starlink-mobile-is-pie-in-the-sky-thinking-at-least-in-austr-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR0ExZFdIM2lDUXFqcUpSLU5pQ1pKMnFsZnRKUG4zaFdTNnE5SXQ5aDNSWUtFSmNyYUhNaTZFM2NJSjIySjE0MmMxS083ZFNYU1FKWlc0OUw5SjdaRlQ0bVpCcUJ6LXBYTWdndFhWYmc3MUxGZ29qNXdCcmxTdnVZNExVakhEZTVOLUFpNWZhRnFWMTRYZ3dnQ3AyWDBPbHRRbmV1c2thenRfa2ZycUlDWExhWTZuaUdCeHpmZXBvOE1QQ2c2MjFJU2gyWUlEX3ZaVUlvd1JnYzVheGhtRkIyRk9IYmdYTmxaSFo5YnJ6cEJkSEtfdXNSZjBuM1NrMFdrZC05eUxFblpSNm4xNEE?oc=5",
+   "source": "Benzinga",
+   "publishedAt": "2026-12-09T05:59:01Z",
+   "importance": "major",
+   "id": "gary-black-cites-warren-buffett-advice-to-explain-tesla-spac-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Hillary Clinton EXPOSED for ‘completely baseless’ claims about Elon Musk",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ1ZGT2EtNXhTSDAyNXdfRnRvSXp5WUluQldVOFk3VTBESTBEZjlkVUJxdG5RVlNzcDNWS2g2Snh1cXdMNEFCWGtBd3piejEyVWVaYXBiMEtleFZrLVVuNko4czdZRVZNQUxLUGFtLXZZX3MxdHhIS0JCeGNnaU1tSHVCcXhaRi1RMEtvSWJtNzF3SUdYVlZBT3JKSW85TzVDQXBjamZqVnRINE9OM1FPUFhIWVZ5UWUwTkstLTZuXzRUSXlmc2Q2eFU3RjFFZnc1czR2eWxGOE9hMzVIRjJ5NmxJTzI2Wk1ZRnNCSC1Vcw?oc=5",
+   "source": "The Australian",
+   "publishedAt": "2026-12-09T05:39:26Z",
+   "importance": "notable",
+   "id": "hillary-clinton-exposed-for-completely-baseless-claims-about-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Starlink Trial To Help QPS",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rZkNOQ2ZpcTNqdVNrcGRpbHZDUnRhUFBKcVRBSGdlZkFabVM5dC1kN3BwMGtqWkZlOFR2bTVzTG9LVzB2NFZTVmUyd1ExRDRqNmYyc1MzUVJVVHd3MlU4eXBVc081UUhNaHZieGpnQmVFUUhtZWd0OGpPWGo?oc=5",
+   "source": "southburnett.com.au",
+   "publishedAt": "2026-12-09T05:07:20Z",
+   "importance": "notable",
+   "id": "starlink-trial-to-help-qps-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Verizon CEO challenges Elon Musk, says Starlink lacks competitiveness even with hundreds of billions",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWtLVGJQUWtoVVRydkJQZUpvd0RpUFc3cWpqU2FaYzFNYzg0NUFISXZTTVJ4UnFBRDJ3dlJwTDVTM2VBaTJzbFVoaHktbkY4a0ZlYTFQcXRyRmx6bndiQkFIVXFSQjM5ZlBWV0xTRU9fVDFLcnF3X2lMQ1EtTDRIX1Rxd0pBRHYwN0Y2WVF5XzdYLS1icllGdEFnRHlHQlVtX29HbE1Xa0E1QUNJa3pxcHNsVndTXzI5b2tUZmlOOXZuY0ZwNDAxVTRBNGlJRUgycXNoT2lLa0phbWprRGc?oc=5",
+   "source": "디지털투데이",
+   "publishedAt": "2026-12-09T05:07:04Z",
+   "importance": "notable",
+   "id": "verizon-ceo-challenges-elon-musk-says-starlink-lacks-competi-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla Has to Sell Its Roadmap Without SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmVyN3Jzbnk4cm9MNWt5TEVkN0o4VVZwc19TRDZBU0tsM21qdDV4WHdSR0hEQlVxeXROSWt1Q0tOQXVJRXVkYjB5ZHFic2tscFRMTVNtNE8xSEhSWUotNGxsX1FZaHJqQl8tUl82UUdrZXhtcTFXTjc5c2REVzQ0YmswQ1VMMUMwTE5oQXBVbVBXQUp6b2dwMC1zeERMYWRkTW5qQkl4TGY?oc=5",
+   "source": "The Daily Upside",
+   "publishedAt": "2026-12-09T05:03:53Z",
+   "importance": "notable",
+   "id": "tesla-has-to-sell-its-roadmap-without-spacex-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Telecom news: TEXMiN, ITI, Ericsson, Etisalat UAE, Paratus, Roke, Starlink",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3lKakVwRmlXT3JQT2NpaDRqOXQ2QmowR04xM2hUM01zVWt5WlJ6bUlReFBGeHFxOG5nUjVoSmZlUzBmd0lrNW14WUxpWGZYV0ZIeTlDVzRmVHQ2QzBjZmFqQUlRZlNHMDJXZmNSVXVUa0R4N21Yd2d2V3dNalZ6dzNheWFoS3JXMnkwX045UWU2VWMzMUgwa01ZTHRtUzdmWTdHWWNR0gGuAUFVX3lxTE9mTnFSYWxyNkJ1LXpCaE9RVnFPUlJRTjRFZHhYUHdoWGpSSmxTTC1lNFJpMXNINTNYQWJHUzBfenJNaGxTbmtJd2hFa2dac3JkNjg0T3pNVktWZUZNTmtZTldLZEphTk9ISHlTZGRGU2tPaHYtQUZZUTRMR0tYVW45UndxN3piODNZZ3AwOG5sdGp1OGRuV0kxN1RuU3Y1ejVMOWlPSk1xbmR2QWo3dw?oc=5",
+   "source": "TelecomLead",
+   "publishedAt": "2026-12-09T04:52:57Z",
+   "importance": "notable",
+   "id": "telecom-news-texmin-iti-ericsson-etisalat-uae-paratus-roke-s-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "SpaceX Gets FCC OK for 1M Orbital Data Center Satellites",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0lKRnE3T2ttc3U3SDFWWDA4QTdYZUVsYTdXVU01Z3JJRk5yUndWeWZFd2tDd1dWMEJXR2RMWVJrYUtTU1V1RUhmUzQ2aTZqYTZ4N1pFVFFRTFpEeGkwZmJHSWNXQlRnSGtENTh2ZkZmY2dUb1NFNmhxUkJxNUxFdUhuVmlqREtwX0VoSW5lU0h0dw?oc=5",
+   "source": "shattered.io",
+   "publishedAt": "2026-12-09T04:50:16Z",
+   "importance": "notable",
+   "id": "spacex-gets-fcc-ok-for-1m-orbital-data-center-satellites-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Starlink-equipped police cars arrive ahead of Wieambilla shooting anniversary",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlduUHFfMVNUam5WVnR1ei0zcGtzTHFCakx3R2NpcHVLY3ljckJJWEUyV2hIMnhYVThVSGJFcWR1bmQ4TmYxd1RIRkdaYTFfWUt1SlJYZ0tJdE05NHZwUkkyLUg0RURWYTR5NElMRVBCU1AtdGxOMHRGZzRGZ0JBZkJPaE1FZldtenVjemd3TDI2OGdGeGVNdFhCVExSWk44NnV6SV9ZYUd2MExrUGRydXNiZw?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "publishedAt": "2026-12-09T04:35:47Z",
+   "importance": "notable",
+   "id": "starlink-equipped-police-cars-arrive-ahead-of-wieambilla-sho-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Tesla (TSLA.US) and SpaceX (SPCX.US) Merger Collapses; Market Expects Potential Revival",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRy1QeThLd0lmaHBnMWJNaDZ4YzFQankyLThOdkhnVXVkUDloUjdlZnBWaHZXamRsNjV3dWtCRDloWDU4SDU5cnpQUlpfWWhlU2x6WDdOYllEdGtfQTJIU19PV21kZzN1UV9rbUdlM3ZiVmptT3FhTU1tSkxrREttcUNtdXRwVnRoLTJ2czVVR3NEWlhFWGNlV1VHYmNxVHBXeUtxZVZKbXBHZWhkNzZFeVg1OE9Edw?oc=5",
+   "source": "富途牛牛",
+   "publishedAt": "2026-12-09T04:29:08Z",
+   "importance": "major",
+   "id": "tesla-tsla-us-and-spacex-spcx-us-merger-collapses-market-exp-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink Jerkbot Price Today, Historical Data & Market Cap",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRGttVXJ4NUZxUlQ3NHhfVF96Tk82cnFyWXJ1cXpBVnhpSXdqSXVuX21pbWpxczM0bDBNVGVnVVkzNmFGS0tFQjl0LWRlaFFiZHRjNFNvYWU1UTBmV3QtMV9B?oc=5",
+   "source": "Bleap",
+   "publishedAt": "2026-12-09T04:15:00Z",
+   "importance": "notable",
+   "id": "neuralink-jerkbot-price-today-historical-data-market-cap-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Garmin's New GSB 20 Aircraft Charger Puts Out Up to 155 W Over USB-C and Can Power a Starlink Mini",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRU5Ca3haSU5WYk9XOE1Kb0p0QnlBWG96ejdHejFlNnlkcEZWaXF4cXZXdXRxOEtHdDF3dG00enhDX3lYdVg0bjkxQmY3NEtQNjg1RDNReHdlQkZ3MkZYU2lEczlnZVpLb3ZjNnNBTkI2MF9KNVNjZ3ViYlJsZUJyREFn?oc=5",
+   "source": "Garmin Rumors",
+   "publishedAt": "2026-12-09T03:19:00Z",
+   "importance": "notable",
+   "id": "garmin-s-new-gsb-20-aircraft-charger-puts-out-up-to-155-w-ov-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Musk: “Grok Imagine Gains Traction” as It Tops Google’s Veo on Vercel’s Leaderboard. Good News for SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGZJc1JOT2Mtb085M2oxVzlzX0ZQR211WDhuY3dQVzNuWXNQY3AwZzNKNUF1a2Z5dWhWb2Rvb1d3ZU1IT0pCUUl3NzRydEtYWVZoU3dVWW0wa0ttVVRSejRjdG9yTXFNRzRleVc2OElUM1lsNUJFVF9GeEFyeEdfekp0NHFDRDZTWlVZRTZINnFWeFlmZHJ2SGNzSTVwalpSVjF2RGtSUzlSeFlxTWU2aC1IVWpQVkhRMkpkMDdQVWV5eEU?oc=5",
+   "source": "TIKR.com",
+   "publishedAt": "2026-12-09T03:02:12Z",
+   "importance": "notable",
+   "id": "musk-grok-imagine-gains-traction-as-it-tops-google-s-veo-on-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "SpaceX Stock (SPCX) Rises 5.4% After Tesla Merger Talks End (Dec 8)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01X2p1eWFqODl5TzN0ZGlXV1UzMjI0c1o5Q1pWZ3ZMUDhRdlV6UE92MW43VVlZWVlzU1ByUkZidy1QZjRoVjd6R1JLbWZpR05wZnd5LVZVTmQ5OUtCMGt0a2ZqczQ0U0l3ZEptNHlTd0RkcWowZTNLcHhyU09GRlU?oc=5",
+   "source": "Gotrade",
+   "publishedAt": "2026-12-09T03:00:00Z",
+   "importance": "major",
+   "id": "spacex-stock-spcx-rises-5-4-after-tesla-merger-talks-end-dec-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUjlZUXR6eTdPYy1mT3kzdjRza1V6d2tTTk9DSXFfZ1pTdm9sanZQQ3VkSk1HWEtESkdnTGdXS1VfNXktN1JvbWxyRk1LV2swVVRuNFNpUXVFWGR4bFdzYU9Memh2UFc3QjBhcXlPQ1BZUW1IdjJHZ0lfUC1qZmV4NVdrNDNsWGRPNVhXUlNWNnV0ZmdoYjR0NUJ5MkNDSlIwbmctb2VjZVpUaG9mMi1rbjJuTFFwZWlFVHZHOGFDLWhBaXJ6d3JaMnBfSnpjczZFM21lYjdRQVNLREloUjhHSDdvZWZIdFFmb1VxRlQ4SUdUX1RpUmZCcjhHLXdSYVc0VFFXTWdZcDdvcURvSkRMamE0d3BmN0V0WDNrU3IxNHJuOUtGdHc?oc=5",
+   "source": "The Guardian",
+   "publishedAt": "2026-12-09T02:54:00Z",
+   "importance": "notable",
+   "id": "lewis-hamilton-welcomes-scrutiny-after-elon-musk-calls-him-h-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Mamdani calls out Elon Musk in his ‘tax the rich’ speech",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWNaSGRSR0kzeF9Ra3huT0VKcUZzNTlCNktKdTV0V3lyeWFhQmlJMnV3TVltX2RqSVNiV3hCVkdkWEtPeVhxM25YS1k0VjBJUHJpRVB0aEJMXzdqSDRxRUE0MWd4RnNJdWlSd0loengyczBJdjdoN2hoSFF0Zi16VWRxYjdTejlQeFdKb0VYWDVxWnlCZjRTSTRTblVOcE9od0syLXllOTJvWmZVdGR3VFN3?oc=5",
+   "source": "CNN",
+   "publishedAt": "2026-12-09T02:53:00Z",
+   "importance": "notable",
+   "id": "mamdani-calls-out-elon-musk-in-his-tax-the-rich-speech-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Tesla Loses a Record $168B as SpaceX Merger Talks End",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkt6YXZSNlFnZXliQjNyblZ5N2tLSlZFMDdmams3czUzWmN6dVdySVQyMHRmdE01YkxFTEZFUzFmVmlaSXBORTlHMWpQLWs1NWJLeVM4TUhkWGMwMVRjV003MUpfeng1UHFjRndCM092Yld1OXZ5aWNMckhJSlN3MWxuUWM3QWlLNkd2aC0yVjltN3dQRTNzT2Jn?oc=5",
+   "source": "shattered.io",
+   "publishedAt": "2026-12-09T02:50:10Z",
+   "importance": "major",
+   "id": "tesla-loses-a-record-168b-as-spacex-merger-talks-end-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "ai",
+   "title": "Musk and Paul Graham Trade Jabs Over Grok's Review of Graham's Retweets",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWlczUmVFbC0ySFFERlBDbHJkYVFJc1lFM1B1eU1GdnZpempSaWcyUE5ENmdXNjBRX3ZZSHgzWHRxWkJvcE1md0xWZk9Nam1EX1NUaDJpMDR1dHdzcUZfMGs0Q0pfbnBMelFoWDA1Wjc4ZmJJVGRDa0tGWTdaVHNLWA?oc=5",
+   "source": "Wisevoter",
+   "publishedAt": "2026-12-09T02:46:00Z",
+   "importance": "notable",
+   "id": "musk-and-paul-graham-trade-jabs-over-grok-s-review-of-graham-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Apparently, Even Elon Musk Doesn’t Always Get His Way",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTklqY3JXN05UUXk5Sk9BZ3hyN3haLTlwUEtpdHJMTUI1VUtWamxCc2RPRF9qR3ZaZDdNUThMOVVNRExybTRTTTFnSWZjNmRWOHF1Y0Q2eU1hMzlQLVplNUljek5LaXVSOEhUMjVaM0YyZ0cyOXNRZXhnczlSenVUNjVrQVlyRkFYdS0wM3hYVC1BblFBQ2c?oc=5",
+   "source": "Inc.com",
+   "publishedAt": "2026-12-09T02:40:24Z",
+   "importance": "notable",
+   "id": "apparently-even-elon-musk-doesn-t-always-get-his-way-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Tesla-SpaceX Merger Talks Collapse, while Mkt Sees Odds of Revival in Future",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGpGQXdMM1BiZ0FFN3c3ZUNmemF1aU9YWEJON2ZEMTBYaTFTSk9PQUctYW1jQjBOcWphOXlnc0MwcnZGZTMyOW8xWWg5REVjYXN0SHpYa3ZJQTNfY2xVVjJ0dEZVbmpSUHAzSW40amFsR1lhTmJLWE94eE1VYTQzRUNFeC13MXMwb09B?oc=5",
+   "source": "AAstocks",
+   "publishedAt": "2026-12-09T02:35:00Z",
+   "importance": "major",
+   "id": "tesla-spacex-merger-talks-collapse-while-mkt-sees-odds-of-re-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "Queensland Police Service to see expanded Starlink rollout",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkFIU25jdmotejdKS1pLTzlTOWF0OXJTY3pLbWxmbnkxNUpKRjg3QXpiV2tUR0NSVWdvVlIzZ1RTMng2TDZPbmp6Umx5dzZzVWlZQ0pTOUtsTGhoRHZITW5CTFMxM1FJc0QwUnAzcWFsYWpDZ3pPUXVMNjQ5dVk5a2lGbC05WGlPbVJmRTBnWmxfcVJXZ0JRTV8wUng?oc=5",
+   "source": "iTnews",
+   "publishedAt": "2026-12-09T02:27:00Z",
+   "importance": "notable",
+   "id": "queensland-police-service-to-see-expanded-starlink-rollout-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "ai",
+   "title": "Popular VC Paul Graham credits Grok for contradicting Elon Musk's retweets, Tesla CEO replies: ‘Take this",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPb2h2YWthb2k0RVY2a01RdjlZeVE0U19zRUhRY3lHZXJ0cFJvdnM3clVDQjZ2eXBXNktpTk9NWjRWZHRMYURiX2Q4Nm42aHpQb2pZYjJBMUZjVUJQMGlhc0dlT1E5TThaVzJMd09NeDN0Qk51dzJBQ18yUkFrYmRycVBybVB5ZDlYMnV6d01HMk9aX0Q5a1EyM0JFcE5vNVYtUVNZX2Jxa1VISGpjTkhjZHlOV2ZnOVV1OV9yMnVpY2xFVHNyTTZRLVRrX2hqSHVMR0RiUDF3dmM3YXRxRHBDckpGM2s0bVcyMnlBYndncF9RbUljbkVWX3ItMENjV2dwb3U0eXlLd2RiYlI3TDhFQzJCdUtSUFNKSnp4LdIBogJBVV95cUxPMVB5UUZtUzhTQTRKYm9pNWlPWEZXM1p1VHk4TnNUSTJGQ1V2VVc5RUg2T3lxUGNKd0hxa2JHWS1STnVzeUdvMnlqSU5laEctZjRXYlRiRC04djJlMmNFa1JDM1kwYXB4X2Rtc3h1cEdmcGVOSUtrcFFoN2FwMUl4NkhRejBqcEw5NG1RM1J0amc1WmxRdEx6SWsxUklXa21sd25Pbl91S2hhbkM3WDFPdVNIWWRzdV96V1hjYllCYWpfaFFJOTJ4S3ZrT0htUHhSdmg1dE1CY3A4YzI1bXk1YXVuM0djcmJOZUdFeGlpSkZfZzdzTDJzYkU3WWhtc2hMRU1OQUxFUHJZeG80OHBRNXlXRnZnOG8zekpCSlJzbmVYdw?oc=5",
+   "source": "The Times of India",
+   "publishedAt": "2026-12-09T02:27:00Z",
+   "importance": "notable",
+   "id": "popular-vc-paul-graham-credits-grok-for-contradicting-elon-m-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
+   "title": "Elon Musk: AI will be smarter than all humans combined",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSS1PRzNFRDRGVnN1WDBqQVNUWHo2ZzlYUXY2bGVra1h2VzBkdW03S09PYmM1V3UteklyLVBDNTZjUXpJb1AwZGhZTThVVDhGaVpybGN4Rjc5bUx6Qmg1VDB0aVR5WS1uNmdHeDhYb1A2TC00NVk1T3Q4YmgySjB3OE9DeE1BQW96S0tNXzdPWFlRNU94Rnc?oc=5",
+   "source": "Sky News",
+   "publishedAt": "2026-12-09T02:26:55Z",
+   "importance": "notable",
+   "id": "elon-musk-ai-will-be-smarter-than-all-humans-combined-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "neuralink",
+   "title": "Neuralink Is Doing Some Amazing Work",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmZuT2FMQW04elhkZGZQWXc4SzZ1RFR6emdGZFJWTkthb2Y5MUpibno4MzR2blR5ZG04SGJfVy1TdVdaU3oxVE9HeHZJTzVmZng1bnVvT0UzYWl6NlNrOHlEUlNySlRRMXVzR0tsUGlHMVdWX3ZjZDlhN2V0eEd0elhGd25DelJKb0FNZA?oc=5",
+   "source": "HotAir",
+   "publishedAt": "2026-12-09T02:20:24Z",
+   "importance": "notable",
+   "id": "neuralink-is-doing-some-amazing-work-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "starlink",
+   "title": "‘No cost advantage’: Verizon’s CEO gives Starlink Mobile an expensive welcome",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5oSFZtV3Rybjc3VEVfZmRqVjNaSG91Y2RERW1fakVPeVVhbGNJLXhBWFRZZ21jcXBmd01aYno5S3g0QmJy?oc=5",
+   "source": "Digg",
+   "publishedAt": "2026-12-09T01:42:44Z",
+   "importance": "notable",
+   "id": "no-cost-advantage-verizon-s-ceo-gives-starlink-mobile-an-exp-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "spacex",
+   "title": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI (AMT:NYSE)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzU0emt4N3dWZlVYRklYazhqR2oycG5CNUprWE11OXVMSzJ0S0w3ZG1RdmVFUExfa3NmOVByN2tJU0FIY3NFVy1WR1Q0cGdxVUN3ekxwcnpwNkV6dzNhRzMyRURBajloV25TdXktb0Zxa0hGamhQQXJWMEdxYnJwTVgtcEZfUTh5OGNwdEtvSDhVOEVHNVR0Zm0yZzRrVkt6NGY2Nkd6NVlWSFR0V2JtcHE4R3pJMElrWFF1ekJTeHhJUQ?oc=5",
+   "source": "Seeking Alpha",
+   "publishedAt": "2026-12-09T01:31:04Z",
+   "importance": "notable",
+   "id": "american-tower-ceo-expects-faster-growth-in-2027-eyes-opport-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Cybercab at $29,990 Needs $299 a Month: The Math",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWJCd1lOLVRDbko4SjQzbWlWamRjYWFoWW12R1d3eldlaXo0bkstX05JV0VhUF82SE5GYjdLSEZ6UkVmdWl5NnZqSi1OcndZR1pzLTFYWVZYS3hPOFhfcnM4WDhEamQtbGgyYkxIWDBXdXYtejN3ckl0OVd4dFdMYnRqSWtqVkpadlN0MVE0WGl1UQ?oc=5",
+   "source": "shattered.io",
+   "publishedAt": "2026-12-09T01:20:07Z",
+   "importance": "notable",
+   "id": "cybercab-at-29-990-needs-299-a-month-the-math-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
   {
    "company": "terafab",
    "title": "Tesla Intel Chip Backup: What the Reported Talks Mean",
@@ -40,6 +990,16 @@
    "importance": "notable",
    "id": "here-s-why-you-should-buy-tesla-tsla-heading-into-2027-2026-12-09",
    "addedAt": "2026-12-09T01:40:03Z"
+  },
+  {
+   "company": "starlink",
+   "title": "SpaceX And STMicro Co-Designed BiCMOS RF Module",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDM1RDNoWEdlemdzSWVVWloxU2NPVUZ5MDgwblVhQlVjX1JNNXRmUXJSMnJCd1ZFRTgxR2E3R1ZpbU9XYmtJQjlPVFlIeFI3S1k5a2JpNUJSZ1VJaFlSUThyakgzNVVmRlNId3R3OHV6eHVJbjNqSXJPQzVyQXpjeUdSLV9JWlJnckZJMXJzUVN0UnBo?oc=5",
+   "source": "NextBigFuture.com",
+   "publishedAt": "2026-12-09T00:14:23Z",
+   "importance": "notable",
+   "id": "spacex-and-stmicro-co-designed-bicmos-rf-module-2026-12-09",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "tesla",
@@ -110,6 +1070,16 @@
    "importance": "notable",
    "id": "starlink-team-series-mlfnow-livestream-summit-cup-day-3-12-8-2026-12-08",
    "addedAt": "2026-12-09T01:40:03Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Musk Says Crewed Moon Landing by End of 2028, Starship to Reach Mars Within 5-6 Years as Timeline Moves Up Again",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OYlRhNHU5MUpJX2RjSGY3VHUzeGNteEFKTGlmVUF3ZHhkTG1ia0h1MEFFQTBtaExUNTlsRktCaUF1NU1uNldiOENtT3ViVS1UaFZJUkNHc1hrS3lIYVdsZVNPOFFWMkFFeTJMLWFYb25oMFAxOHc?oc=5",
+   "source": "BigGo Finance",
+   "publishedAt": "2026-12-08T22:55:00Z",
+   "importance": "notable",
+   "id": "musk-says-crewed-moon-landing-by-end-of-2028-starship-to-rea-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "ai",
@@ -323,6 +1293,16 @@
   },
   {
    "company": "tesla",
+   "title": "Musk Tells Shareholders in Austin People Do ‘Unspeakable Things’ in Cybercabs. Tesla Already Bills Riders Up to $150 for the Mess",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeUtNWFgtVXEzRlFRNGhJMUdmWGpKQVdmM2ZtVE5pRWstMFNVOXkxb1lGYy1TcTBINlFxd1NXOWdtYzk5eVZjSGtPX2c0SHJZTXY4cTdXOGpXZkFDR25zLXNZOV9kcU1PcG9PeFlqaEQtd0ZhcTlRN1hMdGgtdkUycTBRMURyQVhfQUUyUFppa1N3d1IxeENtc3pncnJEZ1ZadHhoN1hxZw?oc=5",
+   "source": "Yahoo Autos",
+   "publishedAt": "2026-12-08T21:20:00Z",
+   "importance": "notable",
+   "id": "musk-tells-shareholders-in-austin-people-do-unspeakable-thin-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "tesla",
    "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWJ0Q0M3SFo1X0ZVaGJyb3VJRlNIU2Z5RkRLSmxTOVBoanRreW9yWDhDN3JtUlRpSTRMVldUOEVENjR0OFRJenFjOWVRck9uX25CNVFQalNBTjdqSDZaQkVDSzRlbWlwT2lackRqSTlyU2hfOEtuRTV0MjJFNEttODlB?oc=5",
    "source": "Electrek",
@@ -370,6 +1350,16 @@
    "importance": "major",
    "id": "jim-chanos-sizes-spacex-s-funding-needs-that-s-1t-its-2027-c-2026-12-08",
    "addedAt": "2026-12-09T01:40:03Z"
+  },
+  {
+   "company": "terafab",
+   "title": "Tesla Explores Intel Chipmaking Option Amid Potential TERAFAB Delays",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3ZCX1Z1YmFlbW8tcVlQSW9xQUdWdklYLWZjR01zUWswNDZIcXNval9TWGM1S3J2d0I5NmFSMGJZNFEzTXBvUlF4eE1JOFphSlhIUGZWMDNKdHdvUEtDTXlQcEI5QzZoU09kZEMybGNOa2lBNlltZXA3cXhhSTJkcjFJbDBTdW54YWVUU3BRZ0lITEZHUUNYQmxhZDh2N1VpN3J3?oc=5",
+   "source": "Teslahubs",
+   "publishedAt": "2026-12-08T21:01:53Z",
+   "importance": "notable",
+   "id": "tesla-explores-intel-chipmaking-option-amid-potential-terafa-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "musk",
@@ -463,6 +1453,16 @@
   },
   {
    "company": "musk",
+   "title": "Trading Like Congress and Investing Without Musk",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTg1ZEZVdzVzcGZ1N3lwVVktVkhtSlVRTHZpVzZtMFBfUWlrelE0emE2SGJKQjR0c281cFJ3Qy1RUzJsTE9FbmNKamYtQW5zOXhRMXpWU0YyeUgxamZKb2pHd0t3dm1IaFgxVUtZbWdPcGk5UV8xZHNmTEhEb2ROY2c1M1U0dmdP?oc=5",
+   "source": "ETF.com",
+   "publishedAt": "2026-12-08T20:34:31Z",
+   "importance": "notable",
+   "id": "trading-like-congress-and-investing-without-musk-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
+   "company": "musk",
    "title": "Colossus 2 may soon use a similar amount of power as all of Memphis",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1FYN21rVlE3SDdqZkc4YUtJYjRXUV9aNHBYYTdnTk1Jb01BV0pvVGsxR013LWJBR2tvaDRXQ29kamctZUVvMmtSUWhIdmdvMVJDZlVOS0d6WVJvOTdQWTd6bDlsaDVxNktsWk8weElKdm9ZUFdOOG5ra3NJWVM1czBESkpLRlloNGMtU0lXZkNJYzJxLTF5dXRGQ1NTcFk4UDAza2RYT0pZSEE?oc=5",
    "source": "Daily Memphian",
@@ -480,6 +1480,16 @@
    "importance": "notable",
    "id": "tesla-s-latest-fsd-release-will-ride-hail-you-with-superhuma-2026-12-08",
    "addedAt": "2026-12-09T01:40:03Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Musk Says “Pretty Much Everyone’s Going to Want” an Optimus. He Sees It Doing Dishes in 12 to 18 Months",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTW9FejI3bkRMakMzMFh2MmpZdnB5ZGF3c016RTF3c3VHNlRvcWdiOE9UT0FKeWJuMjFKamNQd2hXYUFrVFFlVDNIdVN1LVY1SC1Ld25BTW1UeTRvUnNvU0NZVTJ1MjNHSjRXQ1lBN1dESU9KcERTMEp0blRFZWttcUpXVmhjQzlta1dFdERoSU9KaTJ3ZERZQlZn?oc=5",
+   "source": "Yahoo Finance",
+   "publishedAt": "2026-12-08T20:21:26Z",
+   "importance": "notable",
+   "id": "musk-says-pretty-much-everyone-s-going-to-want-an-optimus-he-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "tesla",
@@ -1152,6 +2162,16 @@
    "addedAt": "2026-12-09T01:40:03Z"
   },
   {
+   "company": "terafab",
+   "title": "Elon Musk Meets His Archnemesis: Elon Musk",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43ZFVMSDFnQnBSTllNV3E5WHNNRXBSekYweHFRa28tV19RUTVETGNCalQ5SzVQVGV3OWRlVmZxQ1Atd09iWE02b2lCbVVoUTA4Rlk2R21DMW1aSThQX3l5T0hSaUg1TkJyMTNlcmpRTWk?oc=5",
+   "source": "Wonkette",
+   "publishedAt": "2026-12-08T16:31:04Z",
+   "importance": "notable",
+   "id": "elon-musk-meets-his-archnemesis-elon-musk-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
    "company": "starlink",
    "title": "Top 10@10: Adani Power’s $1 billion stake sale, Starlink roadblock, Scotch tariff tensions",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDhlZ0tRVENjeWdBd3BwRmw3cjRrTl84TnZMdEtsdEFobmZ0aWNHVS1ZVGlDeVQtUXJyZTZrOEluWkwyQ2pPYWtlR0VKR2tiNXJfeUNMZnJnZmNRa0QtYUZtRzZfZG5OR0I3S1RwWlFaaWowZEw4U2V5RzZiVDlxeWc5TW1qMXpoNlZDQ2p1Zlk4VzBMLVJMbkJaOWFVdVU?oc=5",
@@ -1550,6 +2570,16 @@
    "importance": "notable",
    "id": "spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fu-2026-12-08",
    "addedAt": "2026-12-08T15:50:19Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Prediction: This Is How SpaceX Stock Will Do in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUpfMGZ1aHQwZkhiQWV6OFZobG9iV3p0elJ0R1YyZWJ1NS01VERYVFc1UklqMGZpQm45dEFUWG1SVXRQaFRjaDlmSkZDZWdTYVRQTmV3NWk4dXBtdzI3dW5oUUZDa2N2cXZCX1JZNkh6cTcyc3NRNTdRWGdIMG5qdkJDNHM3UTV4SEtwbFpScEVSQ1BLaHJlYg?oc=5",
+   "source": "Yahoo Finance",
+   "publishedAt": "2026-12-08T13:24:01Z",
+   "importance": "minor",
+   "id": "prediction-this-is-how-spacex-stock-will-do-in-2027-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "ai",
@@ -2292,6 +3322,16 @@
    "addedAt": "2026-12-08T15:50:19Z"
   },
   {
+   "company": "tesla",
+   "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmd2cmNBVEFwcU5UOHIzNkhKSURrcjdUeXJBVDVQRTRYWWRFUzhXYTRCTTI1VnQtbkdGTWhxdDU2d08xRl85dXlvVVA5dXZkbDZvQ2k0Wm55amxudzFUYmFhM3FDQmhMRHdpTTRXeVEyQ1RBSy0wWGdMVmtScUJoWTlGbjdBR2tHcXh1TXZINFJmdV90UEtqZXZIODlvZXg5NXNGM2puTUI3SWZaRDJqQUdaZjFPZUYzS0Z6cndoTVJSOHRyREhIQXRCRUdvbm8?oc=5",
+   "source": "Yahoo Finance",
+   "publishedAt": "2026-12-08T10:07:41Z",
+   "importance": "major",
+   "id": "tesla-stock-slides-again-as-elon-musk-s-spacex-merger-dream-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
    "company": "neuralink",
    "title": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUHSAbYBQVVfeXFMTkt4N215aWV2bk9fZVZuRTM5ampQc0dWZmRkZEQ4WHNpa2RQYXE2SGxPa3JiclN1bTk4TkVHU3BkY3pUNG91SVJwOXBzak4xVDZGd2JwMUM0VEtxODItM0M1Ymh4bU5lNlUyaFg5em1nZ3RUTVpPelRUaXB0N1dTV0paUGNjT2ZNRTVrZTBmR0VmQzk0SEE3NUtlNnc3NXJUQ3dNa1oyX1FZNDNwck5DYXpjSHB4Z0E?oc=5",
@@ -2310,6 +3350,16 @@
    "importance": "major",
    "id": "new-york-times-sues-elon-musk-s-company-seeks-billions-of-do-2026-12-08",
    "addedAt": "2026-12-08T15:50:19Z"
+  },
+  {
+   "company": "tesla",
+   "title": "Opinion | The Bizarre Math Behind Elon Musk’s Grandest Plan",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OdlNxVUd6NERBQ3FRaE1aZmdKUXhJUDY3S082WDZxU3hPeEI1akZvQ1RfblRIYWIzclhqOTNyNUpZeHg4S3NENHlDTUJvOHl6U1RfWVhkSUFYYlZDQlBfSkVuZWc3RFE0Ym9rbUFvTzZUU2xCUmlxd0xDc2I?oc=5",
+   "source": "The New York Times",
+   "publishedAt": "2026-12-08T10:03:52Z",
+   "importance": "minor",
+   "id": "opinion-the-bizarre-math-behind-elon-musk-s-grandest-plan-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "neuralink",
@@ -2562,6 +3612,16 @@
    "addedAt": "2026-12-09T01:40:03Z"
   },
   {
+   "company": "musk",
+   "title": "Hamilton Won’t Pipe Down After Musk’s ‘Hypocrite’ Jibe [Video]",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjNkS0pWSXVfdVNHZGJpS0ZrZlJCb2dIQnNnVWpiWlJna2lsZzZ1M2NUcVBBLUxyZmM3Z1pNSUU3NzRlM3hCLXFuMHVLZndQOXJBSXlWNG9QMmwwU3g2c1hUV1k5Zm1venlNdm0xdWdmMEFUMUVSOUMzcmhyMnVxS1R4VEs4NjZhaVFmXw?oc=5",
+   "source": "2oceansvibe News",
+   "publishedAt": "2026-12-08T08:00:00Z",
+   "importance": "notable",
+   "id": "hamilton-won-t-pipe-down-after-musk-s-hypocrite-jibe-video-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
    "company": "tesla",
    "title": "Tesla China Retail Falls 25% as Exports Jump 130%",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFJYMmo0Vy1DRU5VTnhldUgxX2lOejMzYkpGUjV2MEtXajhjaktNWlo3Nk1GXzVjREJON3pzRjFLMnVlWVpFWUNlZHZhTzBVVzc2RjdQOXl0b1dlZFRzZzRBVTZEZUhlcXFJSGk1ZlpiaWYxYnhGR2d2WGFCVE1ibnNoSFVtREliZHl0c05FZDl2T0sxc3JoMWpKb2IzOHZEVXNPdkNB?oc=5",
@@ -2590,6 +3650,16 @@
    "importance": "major",
    "id": "tesla-spacex-call-off-possible-merger-after-talks-fail-2026-12-08",
    "addedAt": "2026-12-09T01:40:03Z"
+  },
+  {
+   "company": "musk",
+   "title": "Lefties Losing It: Elon Musk’s brutal response to Lewis Hamilton",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemxYNHhGYVQ1MVM2cDh6bTFyMTd5eEZ6MGEtVTJTcTZTdVhwcEhuaUJVUUVjeHF2TjhYZ1I3Z0JFRzhIb1RxenJvcU5NYlUyMFNjZ1N2ZWJ1ZmszT3JOWFlkR2JpVmh2R244VnYtS29NRzN2V0s4bGVYdDZTczYtYjdCLWY5MXl1NnNReFI5TDZzUTU2VlNYODF4RnA4TGR3d095RE5FalgwZE5pZTRzM1VrT2NBd3dZaHp4VWRpRU9yREZmeUlCNlNlZXJNZHgtX0JHREIwazJSX1k?oc=5",
+   "source": "Toowoomba Chronicle",
+   "publishedAt": "2026-12-08T07:36:08Z",
+   "importance": "notable",
+   "id": "lefties-losing-it-elon-musk-s-brutal-response-to-lewis-hamil-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "ai",
@@ -2640,6 +3710,16 @@
    "importance": "notable",
    "id": "tesla-cybercab-s-hidden-starlink-feature-is-coming-to-riders-2026-12-08",
    "addedAt": "2026-12-08T15:50:19Z"
+  },
+  {
+   "company": "spacex",
+   "title": "MENA Broadcast, Media Technology & Satellite News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0N5SFViQVdNZFV5ZXdaU3dUZDFBd2ptdkRzRlNwT29RdGhJSlVhMG02OGMydjJiUWZxX3phcUc3ejRQMEtabGRjd1dxWlJkOU9GNXR0RDd5aFZxVGFzNGZwdjI4M0pWdHNXcUpZSnJ0SDJaUWVNV0Q3eU40d1pLM2ZrdGxhLUl5S0lFWkF0UG9MVi1jZmlfaFpJN0JZS3hWWU5MWWltOUpzMEZpOGpMLVV2YkFHSUx3bjBmUw?oc=5",
+   "source": "BroadcastPro ME",
+   "publishedAt": "2026-12-08T07:02:53Z",
+   "importance": "notable",
+   "id": "mena-broadcast-media-technology-satellite-news-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "starlink",
@@ -2912,6 +3992,16 @@
    "addedAt": "2026-12-08T04:33:11Z"
   },
   {
+   "company": "spacex",
+   "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2RfZ0VrTHFYc3ZYUll5UEJmekZlYWZ5anNURmJzeWljbFFSMkhseC1mLTh2a2NLbVdhQ2RZeTZRUTRVUnlFejZRSTFqUEdzcWVRazdkUEtnS2QzRC1XdTV3UDhHS0xmZUJyWmRkS2RVcy1tb29WcGw2a09QUmlsczA1azY2V0UzYkFqX2EwTFRpY2pocVVIMEt5OA?oc=5",
+   "source": "Yahoo Finance",
+   "publishedAt": "2026-12-08T04:00:00Z",
+   "importance": "major",
+   "id": "why-the-tesla-spacex-merger-failed-and-what-comes-next-for-b-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
    "company": "tesla",
    "title": "The price aint right: talks of $5 trillion merger for Tesla and SpaceX end over valuations",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUVhQ0t4cUd5NlJMU29RUmlGU2YzLXkyWDlsdWFJTU5SUnZWSFJiSnMwZUZCcjhKU3F6dEVYdUM1SFZHVTFoYUR3YzkyQnhCUXpoYWtLemxiV0NrTllBWkZHaXJBZWk3c3RwcEwtTlJDRXpFcUhnT3dPZEh0OHYyTGRQWXpMcUtpaVNFYjFlOHFJemRMdVN1TFRJS0Q3d1ZreEV1UnMzUkQ2SzJwazdLYUJqM0F1TmkteVlMcE9WdmstVDRMTGlwOGJuUG8zZw?oc=5",
@@ -3140,6 +4230,16 @@
    "importance": "notable",
    "id": "neuralink-participant-says-robot-arm-went-from-sci-fi-to-fee-2026-12-08",
    "addedAt": "2026-12-08T15:50:19Z"
+  },
+  {
+   "company": "spacex",
+   "title": "Exclusive: U.S. moves to cut rocket launch regs",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GMTBDbTlvdmxTYi1fU3BxTXJHRE5ySi1ua3RkWmRiODMyMGwzaFctWTRMa1lrTXJsOWdIejRfRGdFWUNHaG84ZE9yOU93YXJPOGdIQ1FqQjRVWFZjVDBuLW1MajhFdkNpcXNBdzZQTUE1SzhEZGJzb2EyZUM?oc=5",
+   "source": "Axios",
+   "publishedAt": "2026-12-08T01:43:48Z",
+   "importance": "notable",
+   "id": "exclusive-u-s-moves-to-cut-rocket-launch-regs-2026-12-08",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "starlink",
@@ -3382,6 +4482,16 @@
    "addedAt": "2026-12-08T04:33:11Z"
   },
   {
+   "company": "spacex",
+   "title": "NRO Deploys 16th Proliferated Architecture Mission With NROL-132 Launch",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0hSVjVKWURHcm1MVGR2YjBfM1U5cTNlaEZYX2lCSmRnWnF6NWFYY1dNZlgxVThSWlo1Zm9JdEUxZ3hnVHJ4NDVNQlhWWWRMMlhyLTVJOTIxbkMxN0tOVEdZSmRlU2tudUQtR1gzbHpOdzJJcHY5U3dESXNJNndwSDVHN3RmUVRXVjE0?oc=5",
+   "source": "ExecutiveGov",
+   "publishedAt": "2026-12-07T23:17:16Z",
+   "importance": "notable",
+   "id": "nro-deploys-16th-proliferated-architecture-mission-with-nrol-2026-12-07",
+   "addedAt": "2026-12-09T13:40:38Z"
+  },
+  {
    "company": "starlink",
    "title": "SpaceX’s First Florida Starship Launch to Carry Starlink V3 Satellites",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VGhRX1o0Mi1mVHNHUkRNZ2Zxd01lRkRRUWlOallKNkN3TW9rdU5oZ3k1LWVBVHlUWnZQMGxJaG9QcUZ5YnE5WlZVMmhtSjY0RHc0djNyRThMTUNEN0FpeEd1MlpxaHNNWXFhcWxqZFVic2lrYTBtMlZn?oc=5",
@@ -3420,6 +4530,16 @@
    "importance": "major",
    "id": "after-merger-talks-with-tesla-collapsed-spacex-s-spcx-us-ai-2026-12-07",
    "addedAt": "2026-12-08T04:33:11Z"
+  },
+  {
+   "company": "spacex",
+   "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRGViZUcwZGl3b2lySVNRNGtlVVBWdTdIeDM2Y3ZRdlN0dUVpczZKR0F3YlA0S1B1Z2VZaHNXTWpMeTFFRFNlSEE1OTlZcWNsaU9zcWdTQThKZ2pja2ZPV0NCOGVYMGw2cFdkWWVqVm50VDVfcEdz?oc=5",
+   "source": "WSJ",
+   "publishedAt": "2026-12-07T22:53:00Z",
+   "importance": "major",
+   "id": "spacex-tesla-call-off-talks-to-execute-largest-merger-in-his-2026-12-07",
+   "addedAt": "2026-12-09T13:40:38Z"
   },
   {
    "company": "ai",
@@ -3879,1126 +4999,6 @@
    "publishedAt": "2026-12-07T20:17:32Z",
    "importance": "notable",
    "id": "elon-musk-dismisses-f1-driver-hamilton-s-global-hunger-conce-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX scrap merger talks over valuation: TSLA down, SPCX flat",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkhwUV84SVJkV0dQelZPSXFxN3Z4RFhiaHV5c3lhS0hJRzNDb20zb3N6SkdCUXVqLVVWOHp3LUFOSm5FWkUwWVZ2eTdfVWwzNEp5Y2xsb3pGMVZxNzdCVF9ocXBQVzVSSVQ4Vk5uYTFxMFNOX2ZpQl9faDJONV82RWl5Ml9SUU9SVlpBbWpuRjZvRHJXakpESDJ0NzJuUQ?oc=5",
-   "source": "Beinsure",
-   "publishedAt": "2026-12-07T20:01:58Z",
-   "importance": "major",
-   "id": "tesla-and-spacex-scrap-merger-talks-over-valuation-tsla-down-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SpaceX reportedly has another heavyweight on its side for Starlink Mobile",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYW5YUnhPcHNnRHBkY1p2MmlGWnNKb2UwbzJPdXlKRzFBNW02bGtmZ3NWX2FpVGFuMHVLNko0V3d1Q3RGOUo0cklKaXVsZUw1TFcxUDZZMkFDdnBFNlVja3JwaWVKMEhOcU1pWmt5Q2l3VHBfeVM2ZmFaRQ?oc=5",
-   "source": "PhoneArena",
-   "publishedAt": "2026-12-07T19:58:00Z",
-   "importance": "notable",
-   "id": "spacex-reportedly-has-another-heavyweight-on-its-side-for-st-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla Robotaxi More Than Doubles Miami Area, Crosses Into Miami Beach",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxNZlQwaHRLV2dyYmJ4TGJlUGQ0bDNLZHo1Sl9ka1FHY183SWtZVzNZRHMwVHJqN3paUUZRbDNfaG8zV0NvS0t3bURLZEVOTGljQnRTMTVqNnpEUi01NkVuNGtkNTdESS1xbGlqUG5VelJnbC0ydHhfZ2hWZHBGRFdmYVpPaWV5ZFd2S0JxcGdVXzRKdFJDR0ZVMVlxaVBXZmxJVXphVQ?oc=5",
-   "source": "Electric Vehicles",
-   "publishedAt": "2026-12-07T19:53:00Z",
-   "importance": "notable",
-   "id": "tesla-robotaxi-more-than-doubles-miami-area-crosses-into-mia-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Guide to the Airlines Offering Inflight Starlink Wi-Fi Right Now",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0Vmt2V2dHOXhDOU1PSzhpVXFwcU85dlloeGliTWZjajBkSzFENTNIVy04NV96VGs2amczYVAtNnBfS1RWaHRYdTZBdk1tVGtpcVV1cGtzYnlDenVubDJNRjQwalFBYWlpQUZYY0dGUFZIQTMx?oc=5",
-   "source": "Upgraded Points",
-   "publishedAt": "2026-12-07T19:52:36Z",
-   "importance": "notable",
-   "id": "guide-to-the-airlines-offering-inflight-starlink-wi-fi-right-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "High Court blow for Elon Musk's X as second challenge to media watchdog inquiry refused",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV1VJQzJnUjZmMG4wc09XaTZlQ2UxaTBJTVVDNzZ1TGdNM1lja3RlbE1DWGlWc2V5S19TRUM2VjBOYnJFb1FoeVdIbFhOVXM5MXVsTW5sWHpucjhPWU1CeVROamc5aDI4ZFpDNHNDQ3JhWnloRmhDYWxTSGNXU3hvbUVjOWlwRS1wekR3aNIBkgFBVV95cUxQQktHcFVRaGtmZVQtTVF4X1FqSU5ncEFsMnJmM0hEN1JuQkFOV0FOcG1pV3NySW1yZmlxbGJlS0lDVU5jeVV6T055U3dSd09QOWE4Y0tsQ2M3dGd1S0pScmxPaWlEVERVQllfWFptUWVxYXhjYzFlbTliNW9lRmpOWU9RUUt5Q3EtNFl5N3JLb0JUZw?oc=5",
-   "source": "Irish Mirror",
-   "publishedAt": "2026-12-07T19:51:45Z",
-   "importance": "notable",
-   "id": "high-court-blow-for-elon-musk-s-x-as-second-challenge-to-med-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Verizon's CEO Jabs SpaceX Over Starlink 'Surge Pricing'",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHZVYWZ1bUFsckowRnBQMUQ4aEl1ZVJoUjgzTUp6YnNaZXluZ1FpVkRCT0FWcjZ3dlZSUmxCajZFQzB6ZUFFMjZjaE5odHJIby03VHgtU1NwVkdaLXZxU3JfbUp5OU5odkt6VWpyZGo4bk1IQ0ZQNFlQZTVRdXoxVU83Yy00dw?oc=5",
-   "source": "PCMag",
-   "publishedAt": "2026-12-07T19:50:16Z",
-   "importance": "notable",
-   "id": "verizon-s-ceo-jabs-spacex-over-starlink-surge-pricing-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Starlink Offers 50% Off Residential Max Through December 26, Days After Its Black Friday Half-Price Deal",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTTZuNktNMU9JT3R6VEFCX0c3Q3FJSmliNk5YbFdlbklzbWdqVUJwSUpjYmtrRnUxZGg0SG43NzdkczgxNnJoNTJEcTU1SC1Hb0JKVkJPcTlyUUJMT3AyWlI5YUx1LXIwRHp1WEhhZ1RJOFpVcXktQWFVbnprQUdzRmlBaDVQYU5CSUZUSFZ1TmJrbG55Y2NFZUx0ekJLODA1dnFuM2UyZ1QyY2RHaUs2S2hPemkxb3U1WHZTTzcydnlnbDg0dEVz?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T19:47:27Z",
-   "importance": "notable",
-   "id": "starlink-offers-50-off-residential-max-through-december-26-d-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-   "source": "AP News",
-   "publishedAt": "2026-12-07T19:46:00Z",
-   "importance": "major",
-   "id": "tesla-and-spacex-call-off-potentially-biggest-merger-ever-af-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SpaceX Sweetens Tesla (NASDAQ: TSLA) Owner Perks With Starlink Discount As Year-End Deadline Looms",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa0U5WWJyVXBCcVF1aHFwX1dGXzdXTk0yTzNzMGU0MUF6U3dQTFI1Q3g1Y1RPeHpVSThFUU0xSDRmcGpvOG5BN3RURnozSWluamhsTnRseVdoQWxZdnQtRDJ1SlFkY0xsQmhpenBzb0o4S19SVjU5X2Zwc1IzdlNsV3F1ZHVvdE5jQ0hnWmFoS0diRVotNEFBUXZNcGhXMy1rNEpvMFVka2tRcnJsM2tDc0hsSXNyQVlwa1VRQWpVZHhfRHp4bExqQ0F6d1pMdGpfRnBBTmhMajZDQkpw?oc=5",
-   "source": "Foreign Policy Journal",
-   "publishedAt": "2026-12-07T19:45:00Z",
-   "importance": "notable",
-   "id": "spacex-sweetens-tesla-nasdaq-tsla-owner-perks-with-starlink-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk fails in second challenge against Irish media watchdog investigation protocols",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZkpzaGs3N3JBY0xBTmR3ZkJDdGJNdi1OS1hUamNFWnlsZTRZWU9GRzQ2elhsUmJ1aE9iblgwUmM1eTcyUWhLMms0TjZDQVU2bU9yd1pFWWpkM0RwZXFtYllYZE1PeHoyb3dmOGtIUDdoTFJwOTBHQUFINTE5ZjFnaDFqSFZfX3NVTF9nVjNpeHpXWkNlcEwzUmMzcjdkTklKRkJ3bzNDd2ZyUWd1SGt0cDBXTUFoY3VxN1E3YW5YMkxnY2lRSEpHdXQ3SXotdjJBeGZRWU5RZDh2d25T?oc=5",
-   "source": "The Irish Times",
-   "publishedAt": "2026-12-07T19:40:06Z",
-   "importance": "major",
-   "id": "elon-musk-fails-in-second-challenge-against-irish-media-watc-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Musk Promises a “Cybertruck V2” Made With Optimus. Pickups Are 15% of the U.S. Market",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVllKME5VeXZFM2R0NmJLUlB4aWNzdTYxdE1OVjA4dEh5bVg4cWFWQ3JZTUVfRnFsOUxJNjZvRFl3dTk0QlVRVVNiWlBUTEJsQVV5amZGVWlTdGNCcGNtalpSX0cwQmk4SjBkR01VR2VVZGx5a0R1ajFveUxacS1rTEpEMGcxTm1FbGJvNnhMYzN2UlRKeWFVdm5ReEVkMkgtM1h1RlNDa2ZkT1NWY29KQTREcVNUXzNBQTJCR2RlWGhlR0VHQ0xPWXNZVkJvVU1MX1BZTC1DN1J3ZkFSOG45eQ?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T19:39:27Z",
-   "importance": "notable",
-   "id": "musk-promises-a-cybertruck-v2-made-with-optimus-pickups-are-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "A Syndrome as Nick Kristof Blames African Rapes On Elon Musk",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NMMVM2NFZQTDloNWNTdkctY0FwbUdWOTdSUk9zRUszZ29hcmdNNnhaOWFlS0p6cC1kTWpDNC1MUGdkQXlRQVdCREx6UmlOZVEyQTRBQTVReFpGRVNMQlRzbXNaMkFTeFlyd3JXaDljWEg2bnFVUlZRNlluTXg0ZmtCSEJNX19sZkM4ZXRaYS0za1l4SUdNZFdXUDNFRTctVWk4eEdLMDE5VmFVOHpoYjh1XzdXWVU0aW51aQ?oc=5",
-   "source": "Mediaite",
-   "publishedAt": "2026-12-07T19:32:33Z",
-   "importance": "notable",
-   "id": "a-syndrome-as-nick-kristof-blames-african-rapes-on-elon-musk-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Who Does More Good for Society: Lewis Hamilton the Philanthropist or Elon Musk the Entrepreneur?",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS3JiOEM3NzdZNllvRmY4YmdSN2FJZ3k5dW94bjE4MzlQd3lVejFUVWZPa29mQS1rR0xnenRJb3RiVmNEQlQwYlBud1YtcGVpa0xSN3hsekVVYkZacVV4anhaVUdxSDV5Ykkwc0NrSlJaMWJWZXFZYWxmZjA4SFljUDAtX2R5MzRLRml2SmF3X3ZyUFN6VXRUdXU1T05meEl1aWM1eGdySVlUWFNwT0FRUkY4RmpIUmY2d1ZCS0lXQnA0ajhqQWVHOWZ3?oc=5",
-   "source": "KSLM Radio",
-   "publishedAt": "2026-12-07T19:31:24Z",
-   "importance": "notable",
-   "id": "who-does-more-good-for-society-lewis-hamilton-the-philanthro-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Musk: Monarchy in US 'starting to look better' as democracy has turned into bureaucracy",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQanZva2dBNU45RDk4MnFTYmhGRjhtbFJPUTUycTM5Y1JGMS01ZW5BTGplTFd4WUN3NElZcGY5OWttWTRvUVFieXN4WTBOWXpIWHhlcFh3THIyNmtJUExvdkNOb21TNFZ5b21NRFhJSXhTQkpoTmdBeEFzcFppQVY0S180Y1dVYXV5cWlkOENKTURMLWkzOWNjRzJoalc1T3BmMGVXZHpEdk1wMGtxdmJET3M3Z1ZnWGxMQkQtY000eG54RGJ4UVBkelNuVEp5RW10TXRDZHY2bHZERXdyNmFXeWM0enQyRENKZmV1MGptSUktczVDLUdLb2ZVR3BlS0JpbWRYc0pEa2RDeWs?oc=5",
-   "source": "National News Desk",
-   "publishedAt": "2026-12-07T19:29:32Z",
-   "importance": "notable",
-   "id": "musk-monarchy-in-us-starting-to-look-better-as-democracy-has-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "Tesla's SpaceX merger talks failed. What it means for car sales",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVREZkRmS05odE84TDBuNlloYlc4Tmhob2NHdGh6MUZnaWhBaXBac21UWF9BV3FkdWQ3YS16QkZOUlFtbkFwUThkQ2hwMUptSzhHbHRMZ2ZzY2ZNUXlCNWZsVlZkaVVSVUlWNF9wQy10YzFDUnZqT3NkMVJ5SHVGZDg5SlBuVzhlNkotMEpBWUVHWGQ4Tkp3cTcyVnNmTDBBY0VfczVXMkdIUHg3TlZtTEdB?oc=5",
-   "source": "The Patriot Ledger",
-   "publishedAt": "2026-12-07T19:27:00Z",
-   "importance": "major",
-   "id": "tesla-s-spacex-merger-talks-failed-what-it-means-for-car-sal-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSi1aNXlXLWdjMDNuS2FUbWVILWxCVGEyUjRwb2pCN3VLWTVld0p1bzlKTkxjQmo3bXdGVzltWW5FUzJ0dk84dHVuUWdFMWpRN3h2SEpEM0FxNW1XM1NpZU43NlpSYndteno3QTV5QzhTVFVqSHBqLWIyUUhuVWppMUJrcmdITnhmc2h4T3YxSHVWUG53SFROTi1BTlRqOTlWUGduR05GSWpTVHM2dTBNSDJCd0FYd2s?oc=5",
-   "source": "Investor's Business Daily",
-   "publishedAt": "2026-12-07T19:23:00Z",
-   "importance": "major",
-   "id": "this-tesla-spread-trade-pays-off-if-ev-stock-keeps-sliding-a-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk says humanity is headed for societal collapse unless AI and robots come to the rescue",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObHEwS3VaUEpDS1FhWlZUa2dfWllsX1ZIS3ZhUWo3NUFXaEtmQmt3UHNoNU50cmZHT2ZJdnAwYlRaRzBsNlZWQlgxdWlFcU1yV3lMX0pPd0s4T2pOUE5sYTVYbk1CR21obmdIR0lfbElwUHZwcmFRQWV5OTJ6TkRfd1JuNkM0Ykh0UTB3eml3ejZ0bWhrTS1wSkZZRlFWdmg2dkswTnBOUnUxMFA3YklHQTNvTG13aWx4SXgydl9JeXc0VW9IN3JNWFZhMWpfVEQwenMtQ3QyZ2QwOVMy?oc=5",
-   "source": "BizPac Review",
-   "publishedAt": "2026-12-07T19:19:16Z",
-   "importance": "notable",
-   "id": "elon-musk-says-humanity-is-headed-for-societal-collapse-unle-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMjdDQUZsRHFqdk1xZWRJUmdLczdUYmpyelJwdzkxV1lsb1JZZE11YmJCc0tGVXdGT2ppSHRiUmtqVU1LdXVXYVhUV2ZuN2xYc2VGallxMnVFODlKakhOVDQ5a0JRdDRVakFTX29GVkZUMlJqZGtISHR3aVJKem1ZM2wtU1pDc05lbFJRZDV1N0ZqRUdycTJhSHc1N0pJMTljQnlMMjdUT1BJY2RxakRZQWVxSll4TE9rZlM3QTM0Y2xocDVzbUs5OHlndDFzMVpKQ1hvbUt0VGtyd0hIaFh3Q3ZZMm1RUlprUUthNTB2cUpRcjg?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T19:10:42Z",
-   "importance": "major",
-   "id": "musk-misfire-tesla-spacex-merger-called-off-as-ceo-s-dream-o-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "neuralink",
-   "title": "10,767 Km Across Three States: How a Captive-Bred Vulture Just Shocked Wildlife Experts in Latur",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTNzYUViQlZxM2hUeUJvVVZ3Rkdnd0FwOGNUY1ZIZkRTV3JVS0tzUDhBU3JUYTExUlB1RDlCZmY4RkFJcERieDM2Z09YY19fa3M0clNCV0JJNXRVbjVDejVKTldWY08tVi1ZWkpxNFFfOW9aY3JUMGRnVFd4cVlzcUFFeXZwWW1idjlOa282TWxxaV9DazM5Q3NVcnJFa3N3MnQxWDU2V3FnS2p0NWtoczJFZExNejJnYUthWlFvb0F2QThD?oc=5",
-   "source": "Infomance",
-   "publishedAt": "2026-12-07T18:53:32Z",
-   "importance": "notable",
-   "id": "10-767-km-across-three-states-how-a-captive-bred-vulture-jus-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "neuralink",
-   "title": "Kurkure Diplomacy Works: Class 1 Student Sweeps Monitor Election",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObExKeDNOTnRaQnRURGxPcE0zeHlYZWRYb2tuZjZFVENZUjZyRm95MUc5ZEFzS0JzQ3czSV9yN29ldWp0dGJpZFhMWUVhdGc5akcwcS1zTmR0ZE1fXzN3aWJ3ZFdHWXZLamNxaGpRZWtIVjVFYVV5TmpBanBHS2VXNlpMSzhfSFdFMTZFZHdoUmo2RkRyWDRLX05GMA?oc=5",
-   "source": "Infomance",
-   "publishedAt": "2026-12-07T18:53:20Z",
-   "importance": "notable",
-   "id": "kurkure-diplomacy-works-class-1-student-sweeps-monitor-elect-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk vs Mert Mumtaz vs Logan Paul vs Mark Cuban: mos... | Kash",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RR2l4MFk5bHhNazUxSHkxd0R0X1dWNk5JeWtSSW9xZnRRY0U1WTBxYlNNVzhoSWdyMmdR?oc=5",
-   "source": "Howl.Link",
-   "publishedAt": "2026-12-07T18:46:40Z",
-   "importance": "minor",
-   "id": "elon-musk-vs-mert-mumtaz-vs-logan-paul-vs-mark-cuban-mos-kas-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Elon Musk's Starlink says it's ready to launch in India, but still waits for green light",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlVNdGRYWFpNdzkxandZQ3VhN3ZIRHFhN3VJSjl3OFhBR09IQ3YtVVo4S2NKWlZPNDIxOXd5VzJWWlEzR1RwYWhKYWRMUDZleHJjM050SnZxT054N1F5dlFKZWgzM2VMOXpIMWU4S3hFd3dJV081c2xHX2owR01mUGp0YzdoX3c?oc=5",
-   "source": "India Weekly",
-   "publishedAt": "2026-12-07T18:30:18Z",
-   "importance": "notable",
-   "id": "elon-musk-s-starlink-says-it-s-ready-to-launch-in-india-but-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "Congressional Democrats Ramp Up Scrutiny of Elon Musk",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaldPV3dpSEp2ZlhZSTBMTlZ6dGhXdXVEc1dxMUNZRVR1ZXY2YnJ5cFBwQTVnUG1hZm5EcE9uVG14QVJ0RnNnanNoNUhZbmRhZFpfeGFQeU0yWlkwVUc5OVR4VE92anlxaDBaVzdzc2VtMU0tczZvQWhyckdnbkF6ZHRQU01tY01lU1NvODVGX1FMX2tPbGc?oc=5",
-   "source": "Political Wire",
-   "publishedAt": "2026-12-07T18:22:15Z",
-   "importance": "notable",
-   "id": "congressional-democrats-ramp-up-scrutiny-of-elon-musk-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "SpaceX Dodges The Tesla Bullet (NASDAQ:SPCX)",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ab1ljcDF5STdvcDRlcnNySmI5d0ZwZXZWR0ZVcE5taEtVY0JDNjJhR3llaV9QY20tdkRPOUFlZG8yN3FnRzFIWjNBd3UzNGh2NHhQS2lQVGgwOGV0dUd5QkZuN2JDWHNZazBkanc3cE5nNi13dmk0ZkhpYw?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T18:19:10Z",
-   "importance": "notable",
-   "id": "spacex-dodges-the-tesla-bullet-nasdaq-spcx-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42aUU0R0NYWmhIN0UyOXB4cWxIaUY0dGxGV1E4TmRGcW12dENGRjE0T2FzZjN4eFFPd252d2xDTkRyRlBseV9jaHEtNW1vVVdDaWxlTU1nekJxaEhFMGhvdldSS2ZpQWNFZFZBdktHNC1UeVhyMTV6SmtHRjdzRU3SAYQBQVVfeXFMTjl3engtQnFuZGc5dzNNRjdsOC1rX0tuSnBnS1YxM2o0bm14dm03dE5reUdneDJxRWlZTnNEUDBGX1FPaWViN0cwTW1BalRiVzFoa0xWRG1zbDV6VVp0dkpEd2N1bm9rWEItakVlb2RnSk1XaTlJYXJYcVBuY0RrMTlMWGpr?oc=5",
-   "source": "CNBC",
-   "publishedAt": "2026-12-07T18:18:25Z",
-   "importance": "major",
-   "id": "kalshi-traders-caught-holding-worthless-tesla-spacex-merger-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Vandenberg Supports 81st Launch of 2026",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3FsNmR0QklzM0hTV245R28xSC1fQlM4ZHhDekd3My1ReVl0VzJvWE5OamU3cEswUU1scWxYT2RBbElzVXQ2SHZ5Ni1zV3NrUDdFdXF1NDRCeW05TXNCWHBFXy1ZR1JnaFFpeVdLZkZ0VlMxMU0xYmo2NkxJRXhLeHFPb2EtSlFfMjMydjNmcEg2Wl9ja2NzR1ZTRDFxV2tmODlJNWFIVV9nZjhZZnVBQjZGbzJuQQ?oc=5",
-   "source": "Vandenberg Space Force Base (.mil)",
-   "publishedAt": "2026-12-07T18:15:08Z",
-   "importance": "major",
-   "id": "vandenberg-supports-81st-launch-of-2026-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Is the SpaceX, Tesla merger dead forever?",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeldPMVVvZ0o0RllGQ2xUNnRRaVVTckxDbjJYUXk2cmxZOW91cU5QT002RzlmZk1seWtXNk9nVXduY0FHd2prbnhjVXJZejB6VDAyQlNTY2JFTVZMR1pMbFMyZjBZTEpqejJ2U3A0ZUE4SWJVdGRRd2xqWVRrSkdJM1VWYWpnZktvb2FPUlV3OA?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T18:12:01Z",
-   "importance": "major",
-   "id": "is-the-spacex-tesla-merger-dead-forever-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Meyer Distributing Announces New Partnership With TRIO Flatmount | THE SHOP",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREtMSzBXUEZGam5oVzFoNG9MWGMzNEthOGlwSXdNZGdoNXF2dUZzbFhJT3VacmtoUEZFNl9XcVRrQTRQOFpBYzBZVkh6UUJLb1BqTndKYUpUdF9wbUVScnZPOEVlMHEwMkJiN2NQYWFubTAtSlpMME1KYks2WmlfTEFydUZUY0JuaTZoWkl5ZGN4ai110gGcAUFVX3lxTFBNWmx2WGxRcWEyMm53NDdFMGtLUVdSMkd2RDVoSlVxOHRjTW5scTNlcnRSQWdaZkxvUTBybUszdzNJS2V1UVRvRy1vTXFpMnU1UmVneW9LaWFYMEFqcjdlN0xBQ0VhZ1pyQ0tTSFV3cDE4eDllR3NLN3dlZ040VDA2SVJubkhrZkxTVFZCMTJWdkpTdTMwV09jck4xNw?oc=5",
-   "source": "THE SHOP",
-   "publishedAt": "2026-12-07T18:02:40Z",
-   "importance": "notable",
-   "id": "meyer-distributing-announces-new-partnership-with-trio-flatm-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Merger Or Not, Tesla Is Misunderstood (NASDAQ:TSLA)",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0U1MjY2aWtqS0lJOFVERlpuUkhsemg5ZUVSczZCelYtbmI4UGdlZ3lhc1BNcGdLcVgxeW8xdkV4b2lKWWFvT3A1OWwwYWNlcWx2SzJPQ01fYW1yZWU5aEd2VDJXX0NfcGE0UmNUWUhhRkM3aURsNDVHQk91Q1haRlJFbw?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T18:01:16Z",
-   "importance": "major",
-   "id": "merger-or-not-tesla-is-misunderstood-nasdaq-tsla-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Is Trump a traitor to the West? Here’s the recent evidence",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNC1GZDdrNTgzZS1feHhXZV8yTm4ya0Z5ZGtVbV85LUxXX3g5d0R6aWxhcVg4N2RZYXhDU0RVMk5xa2w3QUhCTXpyOFBXNzRiTk84ZFFhTW1FVFhTMXdVbGdSdXBvYUQtdVpmTmFKV1NVRmpxWk1qQzVtcjE1elJJOUgtREJGZWZUZWprYU83cDcyN01HZldSZnJDeUR2SG9sWlRLUkhmTVJMczlMUGtsTzRCQ1ZPQmRDRC1WN25n?oc=5",
-   "source": "SMH.com.au",
-   "publishedAt": "2026-12-07T18:00:00Z",
-   "importance": "notable",
-   "id": "is-trump-a-traitor-to-the-west-here-s-the-recent-evidence-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Extra Bonus Quote of the Day",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03U2QyZVdEV2poUGVFbW82MU5yZVpULUtVZmpFeUFFc2k4TV9zRVZDa1IyYTFzR3ExTjNudUJSMjlPM1UtZU1mUzdNZkNXRHdvTTBxTUQ0NlV3U0hKTGl6aE15SlhoLTd2UmQtd1dFWDRQS1dKOUFmZkd6cw?oc=5",
-   "source": "Political Wire",
-   "publishedAt": "2026-12-07T17:52:04Z",
-   "importance": "notable",
-   "id": "extra-bonus-quote-of-the-day-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SpaceX Launches 32 OneWeb Satellites, and They Aren't Starlinks. Here Are the Numbers",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXVhRVE0ajhpV0lIVUw5RzZucVk1M3RoRXV6dGIxV1hhSjAxOVptdlBtUFVjdnU5NVpmSlg0VFNCZ1NnUjVRTDlJRFd6bjYxVnV3QkhnOVFDTUNsMFV5M0hqOWdaSGRWZDhhbGE4VEROWVZUeGFWN2NqZDRULXlvWEgyWi1DZkxORTI3bFRXOXpDZV85YnN4MEZQYzFzNERZWDF4LUxVdDJZaG92ZnhsNVBHMFZQUQ?oc=5",
-   "source": "Around Prague",
-   "publishedAt": "2026-12-07T17:48:41Z",
-   "importance": "notable",
-   "id": "spacex-launches-32-oneweb-satellites-and-they-aren-t-starlin-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "The Tesla Model Y's Structural Battery Was Nearly Impossible To Repair. The Cybercab Fixes That",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXhKM0o5WlI2Q1VHTm15RVBlWUxybS1pRlBzMHNYQnIwbVBjTzlyRzlHX2Vyc3JkRUIyVUtlRnctR3B5TEpENVlzdWc3eEtydDVMMDdWMW5GZmlRa1paZ1lkTEM4Z0ctUHVvdHFYeTkybDkwWno0QlFwUjVDX0pXbm9LVFMyelB4SXRZNE83VFg0UU0?oc=5",
-   "source": "InsideEVs",
-   "publishedAt": "2026-12-07T17:46:13Z",
-   "importance": "notable",
-   "id": "the-tesla-model-y-s-structural-battery-was-nearly-impossible-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Buy Tesla Under $420: Tesla Just Made a Quiet Austin Move That Proves Cybercab’s Hockey Stick Is Real",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNUtaR0ZmLWFTQlFTYjdxWHB2dDM4eHhia0xSbDdLbmt1NnllMmNyMFpCV2FVTFpYb1VWdTlsbV9LWGZlWkVPMVA3c3MwWk9nRDJkTzFyTDlIQjlRd1FXdFhtTndoWFI1eEFsQUt4Z1RsRWFZWHZubkRZbVJuVTRaT3hOQ2xNWlRscC0tZUhmRFhPQ095MmVHRnhvQlRSNVNOQmlXVUgtQl9VUk1ubHN0amlBajd0ZkZmWXdVU2lwX2F4Q0hkOU1XNW5ud2VnaENXa0tSbG9HYlpsQQ?oc=5",
-   "source": "24/7 Wall St.",
-   "publishedAt": "2026-12-07T17:45:00Z",
-   "importance": "notable",
-   "id": "buy-tesla-under-420-tesla-just-made-a-quiet-austin-move-that-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "What did Elon Musk say about democracy?",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPektwM0tIdjBtbG9KQmdFS3FoRnl5VnRQeXIzZ1prTDE0Um13WklaZWZQbVQxOTlkbkpFcjQ5WkVTSWdTLUJXWE54RXhrV3FUSmlIYXk5VVlBbWR6Vy00UDBYZ3c2ejExYWFaN3ZkRTRkRm1Jd2ZncEVCQ1VtbTJ1dXJPc0lVeTkwNWZ4SGhSVlhxMXhLLU1ETWtHYkxreU5oeDI1YlAxdmpUMlFLMWl0dU56Y3pGNU5WLTN2M0F4VEV4QVYyWVRzS2phSFE5eTFzeU5vcGhZMEhIU3pHUE9Hd0c3N2duTG8?oc=5",
-   "source": "We Got This Covered",
-   "publishedAt": "2026-12-07T17:45:00Z",
-   "importance": "notable",
-   "id": "what-did-elon-musk-say-about-democracy-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzTjlfM21VXzVUQ3RWWTNzMVRVYVFidEdZc2tfdW5OeWxubFU4QVo5ai1WOTR2VWtTNUNXQ2lRTjlqY3F0LW1tVmkzUXdVSnZacDlKeEZlMlZCYm5CX04tN0RJNXZFUGNJWHc?oc=5",
-   "source": "TradingView",
-   "publishedAt": "2026-12-07T17:39:01Z",
-   "importance": "notable",
-   "id": "intel-stocks-fall-5-32-as-ai-selloff-outweighs-78-data-cente-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Elon Musk’s bid to merge Tesla and SpaceX ends without deal",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xQUpuSmhvU19tZkFzMUQwUWxXOTV4YlUzcDBLU1hGc05lU19RZURRLXFVM3Rwa2pMNHEwQlhOb0Nxc3RyYWcxbVRST1FTdWI5ajB1Smo3ZnVvUTRVUkNFc0wzVUVfUnFaLWNLTTE0TzZuSk40V3dj?oc=5",
-   "source": "Automotive News",
-   "publishedAt": "2026-12-07T17:35:00Z",
-   "importance": "notable",
-   "id": "elon-musk-s-bid-to-merge-tesla-and-spacex-ends-without-deal-2026-12-07",
-   "addedAt": "2026-12-08T15:50:19Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla's FSD-style driving finally clears China — partly, late",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2pvLWVPTWVfeXBFeDZPUEFyU0FVY2hTczBVcXFUMDFPZVN1X29RcG1ya19ubDNZLUdzbGxLbDdzM0VJRkdlQzNFQktlb0dhQ0lqNFgyZHN0VDBXcHlIeFhKZUVlWGVzaTE4R1NIbWcyX2k3SVV4ZFJjX0h2NTJxNWd2ajU2VmE5dDE4YzdEdElNRzhh?oc=5",
-   "source": "digitimes",
-   "publishedAt": "2026-12-07T17:34:00Z",
-   "importance": "notable",
-   "id": "tesla-s-fsd-style-driving-finally-clears-china-partly-late-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk’s Father Hospitalized After Health Scare in Rome",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObzlyb095UEFkSGFpeDVBLTVpSC1VYWNYcU0xZE5KX3BJRWJNVnJBbmU1dzJQOEFZd1pkX1I3aVB6M24za3k0a2gxMm1wSDRlR25MSVNNakJSb2lEeEpYQkNneTVVNGZHY05IRUM4NkR6OTdnZzBYNXhqQjVoSEZvUUpkYV9YZ1E?oc=5",
-   "source": "AOL.com",
-   "publishedAt": "2026-12-07T17:29:36Z",
-   "importance": "notable",
-   "id": "elon-musk-s-father-hospitalized-after-health-scare-in-rome-2026-12-07",
-   "addedAt": "2026-12-08T15:50:19Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Musk Pitches Uber Drivers on Owning Robotaxi Fleets as Tesla Prepares Cybercab Deliveries",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rd2JaS09pSXVFNml5Z3VyOW56MWhuc0sxVU4tSWV0bzNwZWxEd1hmNWlfRzNla0p5YmtRNjlVWFd6OGwwRWh3UzlXZzVWQjJJb3JRUUw5WmNzemdkTUo1R3F3anFEUno2RmFnV2JjeG90WDB5M2c?oc=5",
-   "source": "BigGo Finance",
-   "publishedAt": "2026-12-07T17:25:00Z",
-   "importance": "major",
-   "id": "musk-pitches-uber-drivers-on-owning-robotaxi-fleets-as-tesla-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Lewis Hamilton vs Elon Musk: Tommy Robinson’s Tweet Goes Viral After ‘Trillionaire’ Row",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU05vdG8yanZmWER3VmkzRjluOXVpRzZtRVl6YXlyMVFPZEozWEtpd2JpaWhhbG1pNXQ3aHlBUE40SVVHcVhlQ2R6TGNvblEzZHFxQzUxRkhRelFjcDhnMktsZE8tLVlrY2pZNE9qMzJyUGVKbTRRMmJUNGpId2ZzdzlKeFkyaHU0WU1feXVDN0E4S1pn?oc=5",
-   "source": "GiveMeSport",
-   "publishedAt": "2026-12-07T17:24:15Z",
-   "importance": "minor",
-   "id": "lewis-hamilton-vs-elon-musk-tommy-robinson-s-tweet-goes-vira-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Don't count out the SpaceX-Tesla merger",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZHMyM0tXcExUOUEycWxIODZKYmVaY0dfdjVsSzZ4V0MzSDUtSEIwblNUaThKaHJ0X21KVzYzX2d1Ti1XblFXUG9LNHlveHdHTXhldTZvNk9PLXl4SW1OYkZB?oc=5",
-   "source": "Axios",
-   "publishedAt": "2026-12-07T17:21:20Z",
-   "importance": "major",
-   "id": "don-t-count-out-the-spacex-tesla-merger-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkxfR0RMaUVOZnpKOGltYUVsTEhfdC1CSUliNTB6aEM3SVVyd0FPQjU5OC1xMi1weWdBUW9IS05ubXdlbTU5aXByVk9zV3JsajUwZmUtcWt2ME1wMV9uS2ZINFRLako3U213U1FUaC1odWwyTEdoRElLTGxMMjRDV3ZKMzZMZno3UHVfZ3JtVXhJdHBRUThsOHJxQmJTZFdGU3JNRFZsSFVlUdIBrwFBVV95cUxQNld4dzl0eGtiY3ljbmkyUTFDSmlCaUsxSjR3YXZmTWZmQWFxREJ1cGFSRGxITnpxMFFIOTlLLTNrcjJiQlpxY3VINVR4MHMyOG54dlVTV1ctYXVSX1lqWDJMcmY2N3RmS3d3cEtkSmg1RHZ0akJmdGt0Uzh6S1Y3aWlpcC1Qc0NfQlJIeUtOVzVuTFNHQXU1V0tzbEZlT2NlaFNvTExSbG5rNXc3S0FV?oc=5",
-   "source": "Al Jazeera",
-   "publishedAt": "2026-12-07T17:13:20Z",
-   "importance": "major",
-   "id": "tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblo-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "Elon Musk’s AI ‘Grok’ Officially Arrives on iPhone CarPlay",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaURsZWl5cHZETElmRVBZams2dlpFNEZ4SjlWMm1BR1A4VktqZVVYS0ZVU01xRWQxengzQzNUV1diMlNIRlZPTGFIeHZjUzhIaUZtRWh1cTNTWmhsdWpIUVZob2x4aHB3UDRDUTVURUstY0NRdG96LXBudmNHWkVlTmhrWWI4S29rRkY0UGhzV1d0eFhoMGVaRUpQNUF2d1lLMkpvODJPOXNDQQ?oc=5",
-   "source": "آي-فون إسلام",
-   "publishedAt": "2026-12-07T17:08:36Z",
-   "importance": "notable",
-   "id": "elon-musk-s-ai-grok-officially-arrives-on-iphone-carplay-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Elon Musk’s Starlink Has Eyes On Broadband Prize, But Verizon CEO Says Current Service “Just Doesn’t Work”",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFZzVnNFR1JmWklrRmJnVFFGckhHdDBzMWRaU1lEYlNrTzdfXzdiLXlvdF9ENHkzMUM3bThjUDZiSmtkTVV4RkFkNFNNYTRuLVhYYk82LWJDaGU5RU1VZW16VUZuSlprbkNaUXkwY0hfbEZGVFd5ODV6bG9SSEJOdE9FMnJGTUtJS2ZCdGJBeTFBWEp1?oc=5",
-   "source": "Deadline",
-   "publishedAt": "2026-12-07T16:49:00Z",
-   "importance": "notable",
-   "id": "elon-musk-s-starlink-has-eyes-on-broadband-prize-but-verizon-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "Grok University Opens With Free Courses on AI Agents",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3ZvTEFuTmVsb2h6dnZzTFNHVWl4TDl0bVpGZnUweHRoWnVUUHY1aDd5RFZzdjJVcnd5aWJ6czFtM1RlN1dwVUZPX3FNYVBES0U3R0k3N2lFbnNmdXBLUWdMTV96VTFtWVZuNXU5akVhVnYxdTE3R19tZzczWWxvSjltdjRwUmlXaXM5b05wczU?oc=5",
-   "source": "TeslaNorth.com",
-   "publishedAt": "2026-12-07T16:47:37Z",
-   "importance": "notable",
-   "id": "grok-university-opens-with-free-courses-on-ai-agents-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk’s $3.5 Trillion SpaceX-Tesla Merger Just Fell Apart. SpaceX Investors May Have Dodged a Bullet.",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRFBtalIzU2NoSnRxYjMwMHBsMjFOaEFKMXlqZXlCVTZ6QV94cG5pSTNjUkxKdTRBWkdZV1luNzllR28zZEEtYkdwWjdxcFdudEp2TWw1WjhqNGtvcGJYZXBLR0NqcVhlU2QxRi14emdTbHNtbnJQYXVnc1NCa2V1S2VGdG9UdnY4QnB6b3NJeTVWRHkxQjdNd0l6NnFGeUh5dzdnT2NmSmREVml3UVZwaU5ObGY3Q0x0WDRxNnVXSXZLMVRRNDZZM3hyQ3E2U2dJMGNGNTVCMVQ3TXpxT1E?oc=5",
-   "source": "24/7 Wall St.",
-   "publishedAt": "2026-12-07T16:45:00Z",
-   "importance": "major",
-   "id": "elon-musk-s-3-5-trillion-spacex-tesla-merger-just-fell-apart-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla’s SpaceX Escape Pod Fails to Launch Despite Musk Support",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZ2NVZRb3VfR3VEQTFmMkpmY1ZJRV85R3piTVl6aURmRmpLWjExR0NOQWRQYm5KUHhvcmJtT204dWR6S2F1czVhZWVXWDV4UWo5cmJfVEs1UndCeTg1T2Q0blo4NmhhclFtRHNGX29RZWd2aXFJWTRzbXBZVjlwc2szUzVrb2szR1BXd3h6MGdjWnNTdzUzUW1DclNkOFQ4WHlQbktkTFJEMEl5cEhRdG9CcnZRV1U?oc=5",
-   "source": "Bloomberg",
-   "publishedAt": "2026-12-07T16:44:06Z",
-   "importance": "notable",
-   "id": "tesla-s-spacex-escape-pod-fails-to-launch-despite-musk-suppo-2026-12-07",
-   "addedAt": "2026-12-08T15:50:19Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkt1WkM0NGFDc2g5dHNiajNvZXhPWVFFRlpSeVJjWWtMcEVlVkJ4NHY0OTk1WkxkWTR1d1BsQUhFSFA4SmFVM2dsSXNnUjNGejdFRTFoVVVhNEhBd1A3dWZwT0tVcWVkNDc4ZzVXamM4ZVljdWl0Z2VFTW1ZcmRSWFdzY1paSEZYOS11anJFYy1YMU9pb29WU2tDYXpVMmR5MXMw?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T16:40:00Z",
-   "importance": "major",
-   "id": "musk-reassures-bitcoin-holders-as-tesla-and-spacex-end-merge-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk quietly lines up Intel as Tesla's chip backup plan",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVFkNmtvOERXdVB0Zl9lbDJjODE0MDhYY2hReTBJcXF2LWRjZUxoVnVua2pNZ0g2SnBsSldoTmZYYV8zeE5ybHZYZm9QU1RvYkxfUlVQa1U1eGU0SXhuZEhKNURTUlNMVnZtVkM4QXVFbU5XVlpxRExwcGtSakEtMkhpWmt0LWV4RjRrTVFuc0lqYWtwS2JKMw?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T16:33:00Z",
-   "importance": "notable",
-   "id": "elon-musk-quietly-lines-up-intel-as-tesla-s-chip-backup-plan-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "An Activist Is Circling Destiny Tech100 (DXYZ). The SpaceX-Proxy Fund Is Down 65%",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON2lpMEFWMERMZ3dUNWR1Mi1Cb2tUWE1md2V1dVFwMHE0YTc4MHVnRUpUZFN3SF9ZU0U2M1J5ekpjY3RyUzF5czVqMWo3RTVyRFNNV0htOHhkajlDSmVGY1VVcGxJeEdKV25yRXJlUHk0a3I4eGY0ckw5LTRFazJ4dFU3azZ0bElBTm1HazMzTUdEUkt0bG1vUWdSOFdTRFNwYXE0WFl0UFRQRkFwRnluTDBuRzBySkNiaWU1UzR3?oc=5",
-   "source": "24/7 Wall St.",
-   "publishedAt": "2026-12-07T16:27:00Z",
-   "importance": "notable",
-   "id": "an-activist-is-circling-destiny-tech100-dxyz-the-spacex-prox-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk Says Bitcoin Is 'EXTREMELY Safe' as His Own X Money Prepares for the Quantum Era",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQanVVbl9OdGl5OUphbFFLUW1zcU9hWW9ONGxOUW5QeVpDWUpOTm5laXdPZ1YtY0JpYnBxSFdxUS02MUNxdl9CT2U4WFp2WHZVSmY4R0hudktDQ29Na09HSk9lLTdVLURmdk84Z0NNSDJQZGlIeHowTWJiMi1idVloUUtGT3J4WTJLcFNtZ1hEWDFJX0lCMDhUVU42UHlJREswXzBMMGQySm03MUtGR0VaVUR3bHhFejF1?oc=5",
-   "source": "Gadget Review",
-   "publishedAt": "2026-12-07T16:26:11Z",
-   "importance": "notable",
-   "id": "elon-musk-says-bitcoin-is-extremely-safe-as-his-own-x-money-2026-12-07",
-   "addedAt": "2026-12-09T01:40:03Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Eutelsat sends first batch of upgraded OneWeb satellites to space",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVQ3d3VITno3WkRFbjQtMzQxWTVSaFFUeVdFczJqc09rYThWMl9qbU8yR29WME9KWEh1TjZMWm85VU9JSk1CX0NWX0UzZWFKNEFoZU1OSVNUdzc3emxGZ0JSb0FmdDRTZVZoTWF0X3hTWlRsLW9Sc2FuSmpGMkdiUkpVQzlObWpkTDV0ZWtnWQ?oc=5",
-   "source": "SRN News",
-   "publishedAt": "2026-12-07T16:16:49Z",
-   "importance": "notable",
-   "id": "eutelsat-sends-first-batch-of-upgraded-oneweb-satellites-to-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2dKV3ZoZkJvcGxjQzNBa3U1LUtkV25PbUNuUVlIWjA0bE9UY3FWMVVXRVVyUDFIaFU3VWp5ZHJla1VrT0NVWWhkNFl4Rm1YMXdZV0lYajRhc0xLM0lWOWprVS1uNTlBUGlrUU40MGhvZDFuaGdNNFhLbVFsNzlGYUtGLXhLYkh3LVRnaEJZSVZFV0lBLTluODVuVDNxTFdfYXBpeUh0bFF5UnFLZm1Bdnl6QmZScjJNSDZSUXdJZkp6YjNSajZwMw?oc=5",
-   "source": "Space",
-   "publishedAt": "2026-12-07T16:10:08Z",
-   "importance": "notable",
-   "id": "spacex-launches-32-internet-satellites-to-orbit-but-they-are-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlSVzA0YnQ1dVl0VXcxekZZcGVUNnBwTEJnR3FCRUgzRWkwOWhjenpnVEpyR0ppMU02THRWWUt5ZzhxWkMtdDA0TGRZWEFTT1VuT2ZUbGIwaF90R0VRSzE2V3NVNWlRbk50ZGs4MEJvUEFxLVR5My1VWGw0Ynh5NzBsR3BQR1k?oc=5",
-   "source": "Electrek",
-   "publishedAt": "2026-12-07T16:07:00Z",
-   "importance": "notable",
-   "id": "tesla-s-full-self-driving-goes-viral-in-china-after-launch-b-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk's companies have made deals with each other for a decade",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bWVnMUlXU2pCdm96MlNJUFhXbGFBWm5ScWZqRGVjQUZEZmtXdHFkbDlQajNjVzRBS3ZYM1JFWDI3cGxkSmh4cV9WQnl3LTdUbzdkWVpPNlUyLTA?oc=5",
-   "source": "qz.com",
-   "publishedAt": "2026-12-07T15:55:57Z",
-   "importance": "notable",
-   "id": "elon-musk-s-companies-have-made-deals-with-each-other-for-a-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX merger talks formed and failed during 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPN2stWWk2VmdSTjl1NmY5UnVXM3JvNUlJXzRUaVJKcHBJR1FqYmhlZnF4RVlMMzN6LVZvNl8yMTFQZGQ4MXQxS0h3M19wTHVsbEs5Yl9QbC1ER283aUstaXZSSXFWaWVDUjRBNzFJbEZaYk4y?oc=5",
-   "source": "qz.com",
-   "publishedAt": "2026-12-07T15:54:33Z",
-   "importance": "major",
-   "id": "tesla-and-spacex-merger-talks-formed-and-failed-during-2026-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbXhkM0J1RklKZGZDMUsydGYtdFFoSGR3TzRFNzZRSG1Sb2xHWTdCZFU3RHcxbmEyY1c0NVJCVFlTZDZlc3B1TG53U2tJOEpGTGQzdnpjVmE1M0NuWlIyRlI4MDc3bm9leWZ1OUpKb1hOTy16VzFaY25CSmo?oc=5",
-   "source": "Bitcoin Magazine",
-   "publishedAt": "2026-12-07T15:53:15Z",
-   "importance": "major",
-   "id": "tesla-tsla-calls-off-spacex-spcx-merger-as-musk-spends-weeke-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Make money doing the work you believe in",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sWEJ1SmlRRUczYVhJQklCQW5MS1hMcGtZRkxEb2RwWHJMQnRlNjNPVU5Ua2VLZTB3dWtxV1NzZEJBUXBDbmEzVTAxbkNMOXg1d3B5YUktb29MREdYeWplVlp6aw?oc=5",
-   "source": "Substack",
-   "publishedAt": "2026-12-07T15:46:27Z",
-   "importance": "notable",
-   "id": "make-money-doing-the-work-you-believe-in-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 8. A $105 Billion Wild Card Comes Into Play Tomorrow.",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTEpJOUdhZ3hwU2VfUzVHNjJUZU9GM2JCODNqM09ic18yXzJpV2J1aVlhZ1RDdkVMN0FaRnlabzJXelItakZINVRXSk43UnF2VFNUU2djZnpPM3MzaEwwbjd3SWMtZ0hObjE4dVdJYldabE5xdzEtY1MwRUlUdEhiQWNreUpjVlBRamZKYkhVbUxjT3k5NDlfTExoN2pPLWVTVEFTekhxTWREbVZDdWlaTEo5NlR1YzllZmRSYkxIMWVVSDhCbjJhckdPaFBSTUxJaWtMVHo4RHUyUUtOYmprRTNCXy0?oc=5",
-   "source": "Barchart.com",
-   "publishedAt": "2026-12-07T15:35:36Z",
-   "importance": "major",
-   "id": "dear-spacex-stock-fans-mark-your-calendars-for-december-8-a-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Could Elon Musk's Control of SpaceX and Stake in Tesla Complicate Future Deals Between Them?",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVU5RktJNXgzVnZtLVJ2a0hwQWppRkgyWXBJellMVjlidFF1dmlvMHA5Z0tMZEJ1MjlaN0ZhQlZKZGZhaGVoQUFsaHVob2Z5V0hXaVJXbEhWUWtYOEZpTmQ4UEd5UmpqaklqZHVDbVp0V2sxbUZfS1hOang4SHlGNEo5SHhOdHFhOXQ0dGhSLWE1RGk5bkVXOHlkT2RRck1DQS1sYU1rajRQQTRkTllLTGo3WUw0N2s?oc=5",
-   "source": "inkl",
-   "publishedAt": "2026-12-07T15:32:07Z",
-   "importance": "notable",
-   "id": "could-elon-musk-s-control-of-spacex-and-stake-in-tesla-compl-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "Elon Musk’s Major Companies Won’t Join Forces For Now",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGlZaXo3bW03LWhnYnVlcDkzVkE2bW9TYi1oX1RuOTFydG5EcndSb2xLdU90N1diMk1pNHZmWFVRNW8wLVdHSDlYX2pHUUlHNWYxUHQ1UTVQMnF3dVdxbnYyTzB3Z29VamlTQjBYVkN4d3gwQWs4MjBLSHlXRGFKaElQd3BXMUFFTUhRNWMzVk54aE53YkZjN1FoNG9LLWpacExHVQ?oc=5",
-   "source": "The Daily Caller",
-   "publishedAt": "2026-12-07T15:31:00Z",
-   "importance": "notable",
-   "id": "elon-musk-s-major-companies-won-t-join-forces-for-now-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Tesla and SpaceX abruptly end megamerger talks over valuation impasse",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFRENnp0XzNuaGVibW5YT0o3aTItNVUxMWozSUh4UUdzd18yOGs1ZGtUTVlVWUZDdU10ZjlnMXdKMTJMT08zLXNkb2IwZXhiNXU1dXVvTWk1M2wzS3JYSUZQSFBFc0podFdUUGNBbl90eWZubHFvdlV0anBKUldFVmdzZTM0OTVudXlTU0dzWldSemdJTU9fS0twWWg2cWxXd2FyMVhuX3V2YzVoei1NV1RRa2x1eW8?oc=5",
-   "source": "联合早报",
-   "publishedAt": "2026-12-07T15:30:36Z",
-   "importance": "notable",
-   "id": "tesla-and-spacex-abruptly-end-megamerger-talks-over-valuatio-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "'Most insufferable hypocrite': News host says Lewis Hamilton's Elon Musk feud is 'pure jealousy'",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzMwOGRCS2ZNaDhRNk9wMEFiMXhvbmFoTWlubExDUTVuLWJVQlNXbXJTQjc5TTlBUXNBNnFBbVpnX25HYm1XSHQ1NU14Y1BPdXYyVklmU0p4ZDlrOEtSZ2hLVks2d2ZNUjRaVDRTbXM0ZnBOQXBoZW5YMWU5cEJVNV8zLTVnbURON2pYVnl3bnc2ZzJ6Tk0teXF3U1RFWURPMnN3UUdIOVE2dVVMdnVZZ0tNOExUT21pUTFfZWJSLU92eW43?oc=5",
-   "source": "thecomeback.com",
-   "publishedAt": "2026-12-07T15:28:36Z",
-   "importance": "notable",
-   "id": "most-insufferable-hypocrite-news-host-says-lewis-hamilton-s-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUZMcldpQkNyV2l6UHFtcURxT3NxRnE4LTEweXhBaldFQmM4Sjc3ektXZV85VkxaTUE4YU5VVldjOG85QXNfbElnQlAybTFNNFpuX2VVaGxUWDRZcmtULXdmTkVTNFprWkRVZU9zaklSSHM1OXRaaWFieG54VDVoclRjZDNIeTROSWwzZHBxTC1UOFJxLXdwTEhoM0o0cDBPNnVUeUFZSkI4SzhjLTVMX3hPY3NLajhaS2tB?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T15:27:28Z",
-   "importance": "notable",
-   "id": "musk-plenty-of-time-for-bitcoin-his-fix-is-bigger-keys-strat-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA)",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekItN0RONEcyRlZ6MXNMQmtib080X0h3UFdyLTlZb1Q4SExnSHloZVcyeGxtUko1QmNDSzdzNWNrNi16dnNOOEdBY3BsVE90OHhVWWxRelZRMzdjVC0yLXZXRE9GeXo4THFaWHZXb08zLVlOcHIwTC1TcDl2TzFTVnNCd2NpRWQxcmV6cW1QcEQxUEJiMm5KX3UyeW43c0dMTUEzekp6N2pNdTYzTFVIQnc5bVpIWmR4Sk9vaUNR?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T15:22:20Z",
-   "importance": "major",
-   "id": "no-deal-what-s-next-for-tesla-after-dropping-the-spacex-merg-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SpaceX Static-Fires Starship 43 and Readies a Super Heavy for Florida. A Second Starship Site Means More Flights",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaGpseWVnQnRGY2NYaGtpeUc2eVpuT01PTmxQTEVxNk9yMXNiT0VsLVhMcnczalFNejEtdlRRdVhLVEUtVGhIYmdFRlRTUXR3UFJLb2VFVVVZVkxXWmlseE9MT0JCQjlZeURBeWZtZ0hjZ1FUYnhaRnFrb1RIcUFfN3IxaUQ0YnVnRGxTV3pXM0Fnb3FmWHp6LTFXc0ZpU0Noby1OZFdfcU9uT3A2MGd2YXBaQi1Yc25hNm5IX1h3TFJZMG9WbmlLYXEtMlBBRkJlTDl2RA?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T15:21:12Z",
-   "importance": "notable",
-   "id": "spacex-static-fires-starship-43-and-readies-a-super-heavy-fo-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk Suggests He’s Open to Ditching Democracy: A ‘Super-Confident King’ Would ’Be Awesome’",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmZKRDBsMFEwSFFaMTMzZlhCblItdUpVNm45OUUwbm9kV2djWGtabDdvRkZmby01NU1rVmFpOTZZVjNqNjFRVmFnTDVQVlZNOFJaNzloLXVaUkJkVm9FN3lzV2ZDNWc2c2JYMUkxMzk1Yk94a1hIcjFHT1FrcEZmM3Zscl9KUmR4NU1aNDF3eW1OZ2dMU2FB?oc=5",
-   "source": "Yahoo",
-   "publishedAt": "2026-12-07T15:18:19Z",
-   "importance": "notable",
-   "id": "elon-musk-suggests-he-s-open-to-ditching-democracy-a-super-c-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
-   "source": "NBC News",
-   "publishedAt": "2026-12-07T15:16:42Z",
-   "importance": "major",
-   "id": "tesla-and-spacex-end-talks-over-merger-that-would-ve-resulte-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "SpaceX, Tesla Talks End in ‘Shocker’: Dan Ives Says ‘Will Have to Re-Underwrite Standalone Story’",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1E5WUFzVEVEeXNndVdiWDdGUE9RSnRPUVptYWJ5dUxVenlSYTlSVmx6QmRRSFpuc0xRdlVqNzhLNFhJbWs5alpTM1huUW9PSmtCcDZsc08xMmcyVEktQjZGTFFFRDdTeXNhZWRPWHVScTlic0tHeVhHNFNWWmZKUHFqT1hzVnF0NEZlYnlOYmZWekxyOWwwZDFuWVc4cno4V0hRTnJkaU9renN4TW9Xb0NLbTNEX3B4Q1doMFJGVHR2T014aTcwTTdHZVFtWWVt?oc=5",
-   "source": "Benzinga",
-   "publishedAt": "2026-12-07T15:16:19Z",
-   "importance": "notable",
-   "id": "spacex-tesla-talks-end-in-shocker-dan-ives-says-will-have-to-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUxaMUhKOEFLdGozYUJybGo2eEE2bXRubE4zcHNoWERZQkxxSGZsaUZHYk9oLWdxaEg0MjdzdEFRaVhpTzRIWC0xRHMzdzlCRTVlZkVrVFlmZmxLX3YyNmNvbWpqTTRBbng2b1F5a2diaC1iMDlLeHlKUkpHWkhGR2VlS3hRUlZIcmVlZlNfTGtfbjFUU21WelZXNDIzX3l0NHc?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T15:14:04Z",
-   "importance": "major",
-   "id": "tesla-s-valuation-may-have-derailed-spacex-merger-talks-says-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "terafab",
-   "title": "Intel stock: Tesla weighs Intel as backup AI-chip maker",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejdxdGV2SU4wOTFXd0JyaG9fTUR1NFVNOGJIR294MUY3bXc2anBhazF4aTdvdVNYdmZ5UmJFeU5maWp3elhaSzRFcDR1M2ZaU3d4RHY3Vi1aWURFSFRaODNmMVYzVFhHUFVqOEhaVjE5R0pmaWtRc0FzREFPQUNJMnJwam10bGQ3SUNpVFBjalJYeGgtcVhsTUswYVFIMkFJQUZDMEpnRDA0MEE0Q3lTVTRjcno1NGtm?oc=5",
-   "source": "AD HOC NEWS",
-   "publishedAt": "2026-12-07T15:11:58Z",
-   "importance": "notable",
-   "id": "intel-stock-tesla-weighs-intel-as-backup-ai-chip-maker-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWG1sLXNaSjNNRUYzeVI1VWV2YmpOMHJPbmZNZU13WEZUWEVKMy1HWVN0d1hjQThqQVRNbXBBMVBFY3VaNlhXeWwySXpuUE8tbEJ5b3hGY2xNZFp0RzRqMTd0V19VcTcwT0pzVEM3SzFCS0pOOVBrZzZ3ejJFQlBUdDhSaU56UWNZTzF0NEw5dmJISjhIVE9mOEsxMHFuYzZxRkdVYjhYeFJSVWxKU2xyRWdzRzdjYms2cWQ3Qko0QjRiWUhNRmFTd2E1NzM3b0RKM2p3eW9sWnJlaDBzX2c?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T15:09:02Z",
-   "importance": "major",
-   "id": "ives-calls-tesla-spacex-merger-termination-a-shocker-but-thi-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "What analysts are saying about Tesla with the SpaceX merger off (TSLA:NASDAQ)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHI2akgyV01KU3hiU1EtZkhld1RNc0d4T0UwT0w2ODJvdnlzV29GbXZtNFJrUnpjMXJBX3ZlcjZUbm90TEtiZ1diZUxmZF9MVEgxU0V6UzY3TDQ0NmJHVWNWMHlwQWtOUkpDanBCczhmLXc1WU5pZUhqYzlkcC1yUS1MVHlJNHBlQ3ZtVi1LTmZIZlM0MzZCUURKQ0x6dFhpYkl3?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T15:07:59Z",
-   "importance": "major",
-   "id": "what-analysts-are-saying-about-tesla-with-the-spacex-merger-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Government weighing FPI reforms, US moves on Starlink and SEBI could move on Castrol India - Editor’s Picks from Moneycontrol",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTVZZmZQa3hwQ2p1dmFSZ1FielZDbHBJdU5OeWtvVUtTYzJDaGZ3M2Q1cDQxbXJxUG5ibHFTZ0ZFVVZOZVBvNEoxejAwVTAwZTdKaUEtMHZwZ2V0OWo5aWJiYVljV1haR1V6TzJZUEZVNWtBeTMyaFNqZHVzb0Y1V1VOcWwwdU1QV1EwM3N2U2dXY0MyczE2Z0d3UXZ0QQ?oc=5",
-   "source": "LinkedIn",
-   "publishedAt": "2026-12-07T15:07:43Z",
-   "importance": "notable",
-   "id": "government-weighing-fpi-reforms-us-moves-on-starlink-and-seb-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Cathie Wood Sold Tesla and Bought SpaceX Days Before Their Merger Talks Ended",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2RsNTNYZ0I0UmV4WWF3dWd5ckZNX0NXS3RKekV2QVBXYUhiT2tLQ0VUdmE3Z2tUV09KZ1hsamhzUWlEeWNiX2FQcS1mQ0lRZlNnN0YyeDdUcklscFlqNTZUNm0wV1pQdDAzUUl4MGs5ZGlOY1Rvd3VmbUlIN1YtX2FWRUdLdVVZV3h3MzlLQzN3eFROb1M2ekNKOFJPS2FFSnlHYWxkUF9iaUhiUHBmZE82Y01OTGFmcXpUS1RFTGx0SWI2TTItWmd3M0hmTUsxR1ItZ1FKeWJ1MjVp?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T15:07:03Z",
-   "importance": "major",
-   "id": "cathie-wood-sold-tesla-and-bought-spacex-days-before-their-m-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "SpaceX and Tesla walk away from $3.4 trillion merger",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1RMZklUdEQ1NUlkS3ZGQ2lkUFdMNzFkalJBcldjZXBiQVp1RmtfZ2xMT2xhN0VFNEpEUFFkUzdyLUdIQzAtOEozRTNEdzF0ZkZTWDJLejF4UUgzRmFRQUNvb1kwQ1d0bFlqYlBxSkVFRGlZdkN3a2xueTU0NkJibF9EOTBtNzBFd01RNGtycw?oc=5",
-   "source": "Euronews.com",
-   "publishedAt": "2026-12-07T15:06:13Z",
-   "importance": "major",
-   "id": "spacex-and-tesla-walk-away-from-3-4-trillion-merger-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla FSD China Test: 1 Red Light Run, 1 Guardrail Scrape",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjVKSno0ZEdFclQ3ZWl1UWNta2xzSTREUmI5NFNxeEluLTNRTi1SZ3ZfcGZEalI0Wk1pZzZNcXEyTW9GMTFEQkMwWVhrZ1I0a08yc0xZVF81cXUzWGVENjQtTS16VXloMGgyRk9XSlE3OWVrcnkzUGVsd18wWEZ1UnRKcjU3eGJPWno4?oc=5",
-   "source": "shattered.io",
-   "publishedAt": "2026-12-07T15:04:34Z",
-   "importance": "notable",
-   "id": "tesla-fsd-china-test-1-red-light-run-1-guardrail-scrape-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "neuralink",
-   "title": "Neuralink’s Pivotal Trial to Test Thought Control of Digital Devices in ALS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU18xYjVGTEJ4NVlweWVQN0ZzOGZvc3RCanJfbk9MOTB3V2U3VUJUTkJUY1dONWRhTk1VV3VKVlJ4eTZEeDUxTGQyN1lXeUg3N1JxUEJnWmhxZzhfU3VEdVBJNDBwcF9BekMtTkkyeU4tOXR3bnlEdmJ4Y1Z3cXFwbG1fQjRpa09rRUdOVWtBVElvWFlEc1VteUpBQmtlV1llVzFWcHlMd0Ntakh4UlgyeHlabw?oc=5",
-   "source": "Medical Product Outsourcing",
-   "publishedAt": "2026-12-07T15:04:24Z",
-   "importance": "notable",
-   "id": "neuralink-s-pivotal-trial-to-test-thought-control-of-digital-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla Stock's Golden Cross Is Here: Is It Time to Buy or Wait?",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVTIzQndJRWtKanhLbkxKa1pkcF9STFpwel9NVFA0UUZWNUMwVHJuTjV2bGpqSGZRYWlpck9vRUlaaldvRzJ0V3FTTlZZNERWNzBvanhYQWh0bHVHa1JvU3RVSmZVemdMdnFYcHo3TlFHZUduZlBDVDlJcDY1LWFfRDZBdUxwMFVsX1NfbGxZcnNLalB0M2hkZ1JyNFpvQVlOQzUyZWhkOGlKMUR0azRkOVRpU3NZTXRwV1NGcE4tM1ZhZGpmQ0gwT3lhUkQ3OUdWQ2xud1BCODFaT09Q?oc=5",
-   "source": "The Globe and Mail",
-   "publishedAt": "2026-12-07T15:04:22Z",
-   "importance": "notable",
-   "id": "tesla-stock-s-golden-cross-is-here-is-it-time-to-buy-or-wait-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Ukraine seeking alternative to Starlink in three countries due to communication restrictions over occupied territories – Drapatyi",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXc5MGc1RkJ5ek5ETEJXMWJJamVBOE15TlZwWG8xSV9lVGVndGNvbnNyVXI1ZnpOaG8yZm5DVEpvSl93UGNSckR5aWdPWV9LcjE5NkdJNFVralhvVnFDQnhtM3NQNElWWVZzQnFSRE5zSm9oNC04amZWbW1qVG9FdUY5bUQtU2FKazBlZ2F1NFFsUkZiZ2hnMVVXbHZtcjZ1RkF2OG5VRmpYeF9PNk1EN1ktYkNvaDBfLWo0YVdSaTlUSldaM1lvQUZqSmtsV3PSAdYBQVVfeXFMTXJVVDVfbV9PNnNnLU56YnVRblZWQjlnck9fR1ZydzQ4cDN0Qlc0Z0JDdnZ0bDFIYlhEcEpob3VJYWdrbC1FdDN3eWdKTG1NR09hWV9XRldVQVBWZThMZkVfbDdvRmxxZDdDSnNKcnI4Y05kRU5RRTZtS3FOekNIZjBWVHk0ZmxENVpBYV9kajVHVkw1Tl9haFI1RmlxaTJUS2hJNEhaQ0E4ZDJWZ1g3RVZfOGp0Q1VHUUU0b3I1Y2VZQmpPWDBZX3VnWVdROGJoMDFYMmk0dw?oc=5",
-   "source": "Ukranews",
-   "publishedAt": "2026-12-07T15:03:55Z",
-   "importance": "notable",
-   "id": "ukraine-seeking-alternative-to-starlink-in-three-countries-d-2026-12-07",
-   "addedAt": "2026-12-09T01:40:03Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk Floats a Driverless “Tesla Airstream” Concept at Shareholder Meeting, Prompting a “Let’s Talk!” Reply From Design Chief",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMEhYWUw4Xy1IR3RfaV9pNkVqMlhrNFdONUk0YWxXekdnbGNFOGNuZXpWMlVqX3IzN0pvb0lqOHlXTl8zaUFiTTB5Vm5uQmk0MGdfQ3ExSkh5Q3FGN1RBTFRRMXNHUVRHVUpnRmRFOXdMd1ZnTXJNRVNtZ19OcnprYmYtQVlkdm9VNmg1VHVwZ2NPOUFTdElDRXhwQ1NkeE8yMGc?oc=5",
-   "source": "Yahoo Autos",
-   "publishedAt": "2026-12-07T15:03:23Z",
-   "importance": "notable",
-   "id": "elon-musk-floats-a-driverless-tesla-airstream-concept-at-sha-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "source": "Reuters",
-   "publishedAt": "2026-12-07T15:02:20Z",
-   "importance": "major",
-   "id": "tesla-spacex-suddenly-end-mega-merger-talks-over-valuation-d-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX Just Called Off Their Merger. Here's Why Tesla Investors Are Taking It So Hard.",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlNGZGs5VlpORTQ4LWxVTWVqZFlYal8xVXVubUgycDI5Q3k5MjVHaUE2Mmx1ekNLMkRjWXBqbjU0YXpvaUZQOUl3YlpLX2ZjaFZhbzBJMm1DZU1zQlFZMU94eEJuclhjbTg4WjcwZllOTmpHSk5fcEFUWnJMWXNhQ00xellLSEg1Qkc5aGNDbk02dHFUemtzY3JubTZEcG1vX041WEplWFVYY1JlODdzbG5aMzVtOFJaTXNWX3dZQU1MaVRpWGtqM2xpSHAyUjlYTlhF?oc=5",
-   "source": "The Motley Fool",
-   "publishedAt": "2026-12-07T15:01:16Z",
-   "importance": "minor",
-   "id": "tesla-and-spacex-just-called-off-their-merger-here-s-why-tes-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "musk",
-   "title": "Elon Musk Bitcoin quantum safety reply",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTVI5Z1JESzdTRlhKV3ItV004djhlZ0pqcFBHRWFfcXdFQTlpWGFDUDRCaWRPM3lDbzFfanM2bTJQU2VjVU5mcFBBR0FVMHdPYzhEWWM4YjFabm41UnQzeDlYY1pCNE5IQnAtbWt6X3JNVWZQS2x5YTRB?oc=5",
-   "source": "Startup Fortune",
-   "publishedAt": "2026-12-07T14:59:07Z",
-   "importance": "notable",
-   "id": "elon-musk-bitcoin-quantum-safety-reply-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkcxaEFiOFBHQ281UnU3MkxTZnAyU2RxRkt1aHJfQjJwNEFCYzRDV2tJcTk1WS1RLTBEUnB5OFZ0QTBLMjlyZGFNN0xnNlkzQmRLOTVDUk9PS3lkOGk3ZVB4V1Y1TElTT0M3MmFNeEpvLXNfNFNLcS1mUlozZnk4QU5vMjdmVmttUXJCa2l3Y09DTkNJV1FEaVRCc29qeGx1RWc1Z043d19RXzhwOEYzQkVFdGZlaUhhUGZGeHlZdF8?oc=5",
-   "source": "Forbes",
-   "publishedAt": "2026-12-07T14:59:04Z",
-   "importance": "major",
-   "id": "elon-musk-loses-nearly-20-billion-as-tesla-spacex-merger-tal-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "It’s No Go on SpaceX, Tesla Tie Up… for Now",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGpjSG5Yaklxc2YwYnhQSF94ZFFOU3RWUUlOeVFWSWFXaDE2VlR4TGRubjhDaW5aSFp6ckpmWUFjZ3c0WnBpaFE4alBGRV9BRXZscWktOHNDSGtYWkpvNkJIR3ZlbzZ1aG0ydWxjdUd5b2pkcnpmb3U4VzRoV1l4YlVURHFaYnRjYlE?oc=5",
-   "source": "RealMoney Pro",
-   "publishedAt": "2026-12-07T14:57:00Z",
-   "importance": "notable",
-   "id": "it-s-no-go-on-spacex-tesla-tie-up-for-now-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end (SP500:)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEQ3dVRpRzVORVQ2UlZZcElHQVZUZ1NPa3JwUUdrV3lPWnVBdFF3MkJVR0I0ZThvNGU5MUlWeTJYQkpsY1Zabnpra1JvUTM5MGhQUkY0R2RxWEhiMzdNVWllQ1I2Y2xNOGQyWVpOanpNdFExUHNDUXlGT1FGQloxbXZtN09hR2hjLUE?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T14:56:08Z",
-   "importance": "major",
-   "id": "nasdaq-drops-more-than-1-u-s-stocks-struggle-as-tesla-spacex-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla-SpaceX Merger Officially Not Happening In New SEC Filing",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTUwaC14WURDdEZEZEFrcEs0RVIwUlNJUnE1UEFRdlFJSllhU1F0WGxmLW1Vb015eU91QmxNSHJ0TXdLR01GLTFCNW91N2N1bkEtOVVEOEwzaTJfZktXUGZLT20weFFDX1VxSlpQTHJodmhSNWRMMUtIU3JwbGc5T2NRbHR0T00?oc=5",
-   "source": "CleanTechnica",
-   "publishedAt": "2026-12-07T14:55:13Z",
-   "importance": "major",
-   "id": "tesla-spacex-merger-officially-not-happening-in-new-sec-fili-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "musk",
-   "title": "Stalin Accuses CM of Double Standards",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjVUa3NBejNSOHhXR3I5YzRaa185Nm4yR215Nmc1M05FYjMzMVJoSEVwTEVYR01XX2Q1ZE0tc2k1N21zalAyWWNyRlhHWUtublpuRlpTM2ZsdEZCZUxBNUlkTUJUNDZHUlJyRGtlNngtUHFGZUJiYkx4ZldZb1U1YmFtb3NDdjdsMkFYeTZMaHBjVnVhaDdjS3FmbHcxcUVsbHoyODRuRdIBrAFBVV95cUxOWEM3UVlUZXBEeG5QRUlJSVpXTG5PRi1BeVdBd3QyOFloVVd3Y2NEZkNRcnhDOUlBd3pyUzhIUlJJOF9JY2lVU055UkxNbkw1elZJQ1NEZjVDeU82d0lnSE9RTnIwOE9xb3V3QkIyWjZBU3dMeVR4TExWdTk4bzg4UXkxZ2haZFZWT2luZFFZalF3WUhOLThhTWFRWVdvOS1VdUM1bUFCSVhNRnJy?oc=5",
-   "source": "Deccan Chronicle",
-   "publishedAt": "2026-12-07T14:54:07Z",
-   "importance": "notable",
-   "id": "stalin-accuses-cm-of-double-standards-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUhSOGZ4TWFDcC1RaFlfMEJ6djBNSE9KX1lqQVlTYmJBWE9FRzZpcVZHRzdkMWh5Zkh1LUY2TnNzS21uZU5EOGRoZ0dRM0VYS1YxSERlM2lEUUNLaG5RVVNmYmxxZTExQThyNzJaU21VS2VLZjVSd1VaOXI3ZVFudmVqWnVjVm92dUxUZUF0SzU3bXMzalZURnRuUjFKMjZXN3NCdmJzLXZCOVRvRWp2UTQzOTEwbFBJUnZkdUYxekd6UUlPdUdWMDFpUzNVVXdSU0t4Ng?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T14:52:22Z",
-   "importance": "major",
-   "id": "tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volati-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "tesla",
-   "title": "No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTcxZEZWLUtfUGhDUmIwb3Y4b3BZSzZWLWFNNWJ5cWtpanJzdEtFTkZDQjBkbFcxZVdrTnUxejJKME44YUFnZHBLUWt0Qm4wOFFBS3poSDYwR2M5Y1Vkai1EYUpsbUN0OHVCdlNTMm8zeWdoTXhJWkJnS1ZPZ3RHTGQwNA?oc=5",
-   "source": "Barron's",
-   "publishedAt": "2026-12-07T14:50:00Z",
-   "importance": "notable",
-   "id": "no-deal-tesla-stock-downgraded-now-that-it-s-losing-the-spac-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Potential SpaceX and Tesla Merger Is Called Off. It’s Real Bad News for Tesla.",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGlUOU9WM3B1aElCMWlPcGI4ckpQWi1GeUZjTExERTdvWjRSRE00cjZVSl9Jbk5vNnI0UXg2Z2loZVZhMnRVNjIzYkt4RVpYNUFUV3psNGNIZFdjNktUVTJtUGRCVDR4NmVaRmdoQU03OHVoZWZlMU44aUdQZnpDNEtvbWw?oc=5",
-   "source": "Barron's",
-   "publishedAt": "2026-12-07T14:49:00Z",
-   "importance": "major",
-   "id": "potential-spacex-and-tesla-merger-is-called-off-it-s-real-ba-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnFBOWctREtLMmRlcjNDR3ZabUt4V2N6bkRVNjJSQmY3NDBUOV9oQW5WYkJ0b0NndW8zTVdwSXB2R2tZNkV4clRwWXJqNjZuTlZLSEJMY0o4Y2ZoREU2WEVKY0YtVXFoRFlaaWRnSFJIYWZYOGs5NGlHdHN0bjAyX0FwZFpwNmxJbW1yYy1DSnJqWnY2SDNQbEZ3UlJ6MkY0dVR1ZlhDUk9lUVFrTXNOSw?oc=5",
-   "source": "Benzinga",
-   "publishedAt": "2026-12-07T14:43:57Z",
-   "importance": "notable",
-   "id": "nasdaq-down-over-300-points-tesla-shares-plummet-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
-   "source": "Reuters",
-   "publishedAt": "2026-12-07T14:43:29Z",
-   "importance": "major",
-   "id": "tesla-spacex-end-merger-talks-mapping-musk-s-vast-business-e-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Breaking News: Tesla-SpaceX Talks End, TSLA Tumbles 12%",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0ZncXd1Q1I2MW1PZ0VPbE5uem5TQXdQWVZnMC0xV2NhZmZZRzY5VE5LRzBacnZBXzRPT0hRa1VpSUItOFZrbUNlUTVTd1ktY19BbFlzYlVoelVMX09xN09qb1V2cHdGam1Pd2MxSDdMMHJadkRId1V2X0ZxVEt4RlFXZjRRbTJzZkNVUy1ZbFVqU1FNV05zNTJ0UUJhcmJtYlNxTGpLbGdjUQ?oc=5",
-   "source": "Moomoo",
-   "publishedAt": "2026-12-07T14:41:07Z",
-   "importance": "notable",
-   "id": "breaking-news-tesla-spacex-talks-end-tsla-tumbles-12-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla’s Fremont Built Its 4 Millionth Car. Its New Optimus Line Is Rated for 1 Million Robots a Year",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGxWQ2FlcTJYSXdEZmFIT2dnRnFnQmlfdnlLanVOYzVsZjdzWWdwb0xBckk4eG9GQUYzZEN6cVdIanVIZ3VCSzZ2S1kwMXVjaGg4aEZJVWJIZ2R0YzF0OUlELU9ZUnczUU1CaXJ4cFNwSU9iOHFlR21Wd1JNSVZ1ejdWMldFWFAwZnZSaDRibDlqQTdQTV9iU05ISDZPcWFDOE1pQ3VJZC1NVEZEYmdnY2NPZ3FGSVRYMmczXzZ4OGIwQnM?oc=5",
-   "source": "TIKR.com",
-   "publishedAt": "2026-12-07T14:41:05Z",
-   "importance": "notable",
-   "id": "tesla-s-fremont-built-its-4-millionth-car-its-new-optimus-li-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
-   "source": "Bloomberg.com",
-   "publishedAt": "2026-12-07T14:38:54Z",
-   "importance": "major",
-   "id": "tesla-and-spacex-end-merger-talks-after-reaching-impasse-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla Stock Sheds 9% as SpaceX Merger Dies on Valuation",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzVybW9ucHpjei11SDJTVlVQWkplX0Znc1FFSmxlVlJDeldEbkQyZ1hIeVRLb3NCdV91enBYeVR0YjY0cEdYOXZTcVlNU09lZk00T0hKTVZTMWk4NWdzSWZzY1NrQXhrR0RVWmhzWkpYMnZYaTg3MmhiZXg0QlJla0l5QVdiV0MxRVQzUUtHVTFId0RZbEFMazhyMzJyUFlWUTlYVnM3QjNjaVBRLUdWdlI3bnk?oc=5",
-   "source": "TradingView",
-   "publishedAt": "2026-12-07T14:38:50Z",
-   "importance": "major",
-   "id": "tesla-stock-sheds-9-as-spacex-merger-dies-on-valuation-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "musk",
-   "title": "'You have several hundred million. Why don't you help them out?': Elon Musk says Lewis Hamilton is 'just talking nonsense'",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGFPcHAyMllxYTRzQ0dfTFNYYTVPSzl6MW1uV0lPR0lCeVZnSUJaTS1Ockd4VHJOYXRLMHBac0hKT0tmd1VaWG5LenBab0t1YjByWUtxV28zVk53emFveUNxTTNET0hfSUtvUzFscm45VmlTLTZPQXFUdVlqaWdOejNicHpoeGNEaFNtZExlS1p0LUJIU3pVTTV6amwwTVFkZk9FdmUwcWg1ZWVValpLcjZ6SHZnMXdrOUllUmd2QWhGcmlBT3lhZW56bXZOeFZCXzJKUU9EOGphbE5kR2NyVERZY3E?oc=5",
-   "source": "thecomeback.com",
-   "publishedAt": "2026-12-07T14:38:28Z",
-   "importance": "notable",
-   "id": "you-have-several-hundred-million-why-don-t-you-help-them-out-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "musk",
-   "title": "Musk Calls Hamilton's Hunger Remarks \"Nonsense\"",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSy1XVjBlU1BxMlE4NnVIOTlDYWFBSS1ldG5sTjZCTjRNTkVXV1lGbWFZOW9EWmhWbjBaM2hVMUZIeHdVcUN2M3NLcW4zVVN4UEVGUUdFQWxlSkxVTkhWcjhSZEpXSzlKWjZTc2ZnYU5Rb2lRSXJLRWREQ1c1VGFHZlVR?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-07T14:38:00Z",
-   "importance": "notable",
-   "id": "musk-calls-hamilton-s-hunger-remarks-nonsense-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "starlink",
-   "title": "SkyWay's SkyLink STC brings Starlink to Citation CJ jets for as little as $37,500",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXlKYXBiOUZHak5oeEVxRGhZb2tSVHhFcEVqMTBKVDJDQWE0MjRZOHpocW8wNmt3VTNtVVBtOElYamFWOGVxR2lqZmc2YkMyUGdTazhidkFUamNMajZlMUlBeFBmSldKcWpEdEFYRzJ4UTFEYWlkaDA3ZXhXZDhDbHNsNXpzWmFIdzBzeTVuRXUxbXhVSWlWZGF0YjRuVDVEcjcxUnlWRHRlQ2I1MHZQSEJfdmFGY0J5dkEw?oc=5",
-   "source": "GlobalAir.com",
-   "publishedAt": "2026-12-07T14:35:00Z",
-   "importance": "notable",
-   "id": "skyway-s-skylink-stc-brings-starlink-to-citation-cj-jets-for-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla shares drop ten per cent as Musk’s SpaceX merger falls through",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVB4VW9OVVZrM3lzeWdyRXRyUlBxOE15c0FPRXdja1JuQm5QZ3VaMEdrUkNZLWVwQ3JGSlVEMk80U1VCQy1NN0psaGZMTGVEazNpZTdJN1h3VzQwMFY2NGVTZ1RST2pJc3d5dEhmUVlKejRGdHAwYnZONXJsUndvM05VSmVxTURyNktoY01VeEFxLTA?oc=5",
-   "source": "The Independent",
-   "publishedAt": "2026-12-07T14:34:00Z",
-   "importance": "major",
-   "id": "tesla-shares-drop-ten-per-cent-as-musk-s-spacex-merger-falls-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVRFWlkxOGpfdDhLTTJYaWg4S05LSC04dncta2hxWXVGWHQzUS16ODVHYnJWMUpuR2l6cjBJNTFTYWtCdW5uZHNwRHNQQk5LUFFJdHNRQ3FmMmRtNzlSUTBobFZRT3BvOVpsWkd5ek9aMEVKUXl6WTMwbmVhTS1uM21XNVBUOUd0?oc=5",
-   "source": "Seeking Alpha",
-   "publishedAt": "2026-12-07T14:33:30Z",
-   "importance": "major",
-   "id": "wall-street-falls-as-tesla-drops-8-after-ending-spacex-acqui-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Elon Musk and Jensen Huang are not above corporate governance rules. Investors need to remember that.",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRnJfZ3QzMWsxZWFQRmdtNmFka3hHbndkUEpndWxZWlNBTWZ3QWFoMkdBNHMxSkVKcVZTXy1KZkVtTkZhQXRJSVN4RDkzeV9GdnZXQU1UbjVwQTRPSGMwQTB6LWYzeWRHYU1KSnFPUEV6d3FmT1BxbXkwZFM1RWdLRjNzZnpReHVuTmcxVjFpc3pScXdhSUxRU29xVDRsZDkyZHJvbWpmbUtRWFNnNEl4ZWkxcFpuWVd0MlRkZTY3QTRiT1U2ZGgzVXVza19qSWZ4NlZnVkdRcVhIVEFEYktHWm1mUjgwamFyWlZfQg?oc=5",
-   "source": "Yahoo Finance",
-   "publishedAt": "2026-12-07T14:32:54Z",
-   "importance": "notable",
-   "id": "elon-musk-and-jensen-huang-are-not-above-corporate-governanc-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "musk",
-   "title": "Musk and Hamilton: debate over hunger, wealth and aid",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeU5Tb2phSzNBUjlOcFpHTEhkSnBfbEFzNWozOTlkcXlUTUNNTm9wWFNjNE56eFJFa0VFakdYTXc2TnFOZm92dU96X1VjZnNWX3JYZWNuTmNvUzVtZElmdVJjS21QSlVUVnA0WWJxcEVXdXlLLTZmeFZDYXZwcmVPSGpFd3NlSUhNbkhPUXRkQ2wwNlp2NU9BS0YyRHFJR212N2F3WEpHYmdValBMTlk5aFJ1SE1pTko5?oc=5",
-   "source": "KarloBag.eu",
-   "publishedAt": "2026-12-07T14:31:48Z",
-   "importance": "notable",
-   "id": "musk-and-hamilton-debate-over-hunger-wealth-and-aid-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "spacex",
-   "title": "Tesla/SpaceX Break Up, Fed to Raise Rates Wednesday?",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVUZwNzRpZ011d19CSGVoSUNqR1MzRlEzTTNieXFTR09KVWJHMUhqV2d6QWxrUGtaUFFNbDFPU21rdHQzWTh5Q2RGTjB5Y2ZjR0FQU3UwekJ1VURacmpRb3RGU3hyaTd0dk0wWlp6dlRCMWl6U1FXcXdVYmJGaDlpRVBHWlRGU1c0MDBKdlBFVFNQal91YXdmSl9RdnA3ejdUbnI1UzZHTmNDQQ?oc=5",
-   "source": "TradingView",
-   "publishedAt": "2026-12-07T14:31:00Z",
-   "importance": "notable",
-   "id": "tesla-spacex-break-up-fed-to-raise-rates-wednesday-2026-12-07",
-   "addedAt": "2026-12-08T04:33:11Z"
-  },
-  {
-   "company": "ai",
-   "title": "SpaceX Readies a Super Heavy Booster for Its Trip to Florida",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPblIxOERndjdicHR2Ykpoak5iTjlkVEpjdXo2LUg5SUl5RWljSkRURktpdGVUM1dWdDNQQVB2VDVWNzlOUG41UGlRcmFuN0hOQlhVdmhROUJBUXlNaG9FeDlqUTIyNjVKVHNHZW5rNFA1QjdzMWx3OU83WFNCOFBDQkxURnVwdw?oc=5",
-   "source": "TeslaNorth.com",
-   "publishedAt": "2026-12-07T14:29:14Z",
-   "importance": "notable",
-   "id": "spacex-readies-a-super-heavy-booster-for-its-trip-to-florida-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "starlink",
-   "title": "Satellite Connectivity in the Air: How Starlink Works on Drones and Why Jet-Powered Interceptors Need It",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGZDN1VIYnpqVEZ4b1dsRVM5bnpCRUV0NGIzZ1EydTNMTWczODZRX1lsWXFGMUdHemV3OElIN28xbzBnMHRRaDVkODVTbGlrNkZnVERpZEFRY2l6X0c3S0tvLXBheUxzM29VcFFrc0N6UTRweVM3Z0FQTlc2XzBCSl9WZ3BESVBqNnYwS2RBcXRvR0hwanYxdA?oc=5",
-   "source": "Мілітарний",
-   "publishedAt": "2026-12-07T14:28:44Z",
-   "importance": "notable",
-   "id": "satellite-connectivity-in-the-air-how-starlink-works-on-dron-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "No Tesla-SpaceX merger after all due to disagreement",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDE2dkFDbC1ya3VlWUYzdlJQd3VmWXNyY0V5RFFTbUIzYXdJOWROWWE3OWxSRkMzZ0VIR0lwdHVvSGtadkVFYkZhcmhWXzB6Vmh2T3FKWHlwZ3hkSDNxOUxvQmt3Q1ZjWTRmSTloTG9OWFhUOW5BWTRoTXVNNkJjR1Q1RjlKZ0NjSzN4b0lGX2N0cXZBWEd0VHJVQmdxMkFzbUZyN19idw?oc=5",
-   "source": "Techzine Global",
-   "publishedAt": "2026-12-07T14:28:08Z",
-   "importance": "major",
-   "id": "no-tesla-spacex-merger-after-all-due-to-disagreement-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "tesla",
-   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVY1MFZCYWVkYkdvd2NIOWk1ZTdvR3hseEhzOU9xbHVHWUwwc1JJanBCY00ySXY4Q0ZWWmhzazJXNjQ3V1NEeEc3SW5TSF8zQXk1M0ZOeDM5U2gwS0tyUWdaSVhCcDFWRmF4RjFpbkV3Sl9VRDVyUDNFaXNTREk5NUxTN3gyOTA?oc=5",
-   "source": "Electrek",
-   "publishedAt": "2026-12-07T14:27:00Z",
-   "importance": "major",
-   "id": "tesla-tsla-stock-crashes-10-as-spacex-merger-talks-collapse-2026-12-07",
-   "addedAt": "2026-12-07T15:26:57Z"
-  },
-  {
-   "company": "spacex",
-   "title": "SpaceX’s Million-Satellite Plan Sparks Fears of Collisions in Space",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDFGbzFEUnQ5NlpqcGEzbHd1OXZnWmdUQ3ZlZFNnQW1YaWxWVWx0VmFrbDRUMEdRTE5hazVnMWlrbTNoWlhwX1kyb1JHMnRIOU1UXzhDWmFSOE9ucUtlUHV4VUxrSWxhNW5qcnd3MzE1LXpfUFNVMnB2dHVTQTJFSUs0QllJaGR1Zm9zS1BJTzNDYVdUaldpakFqbTV2NGx1Z0E?oc=5",
-   "source": "Newsweek",
-   "publishedAt": "2026-12-07T14:25:00Z",
-   "importance": "notable",
-   "id": "spacex-s-million-satellite-plan-sparks-fears-of-collisions-i-2026-12-07",
    "addedAt": "2026-12-08T04:33:11Z"
   }
  ],
